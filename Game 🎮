@@ -1,0 +1,1852 @@
+=== UNIVERSAL MAP SCAN ===
+Map: สร้างห้องหลังของคุณ (ID: 134363641369914)
+Time: 18:14:02
+==========================
+
+[1] TEAMS:
+- (ไม่มีระบบ Teams แยก)
+
+[2] PLAYERS (Roles, Stats, Tools):
+- Player: Hieveryone_4555 | Team: nil
+    * Players.Hieveryone_4555.PlayerScripts.PlayerModule.CameraModule.MouseLockController.BoundKeys [StringValue] = LeftShift,RightShift
+    * Players.Hieveryone_4555.PlayerScripts.PlayerModule.CommonUtils [Folder]
+    * Players.Hieveryone_4555.PlayerScripts.Controllers [Folder]
+    * Players.Hieveryone_4555.PlayerScripts.Controllers.MazeTest [Folder]
+    * Players.Hieveryone_4555.PlayerScripts.Controllers.BattlePass [Folder]
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit [Folder]
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightLowerLeg.RightAnkleRigAttachment.OriginalPosition [Vector3Value] = -0.0016794204711914062, -0.30852842330932617, 0.06836700439453125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightLowerLeg.RightKneeRigAttachment.OriginalPosition [Vector3Value] = -0.0019941329956054688, 0.2653954029083252, 0.0552215576171875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightLowerLeg.OriginalSize [Vector3Value] = 0.7213801145553589, 0.6502041220664978, 0.9855996370315552
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightLowerLeg.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftLowerArm.LeftWristRigAttachment.OriginalPosition [Vector3Value] = -0.0844721794128418, -0.5465703010559082, -0.25582122802734375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftLowerArm.LeftElbowRigAttachment.OriginalPosition [Vector3Value] = 0.08707237243652344, 0.5226044654846191, 0.17624664306640625
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftLowerArm.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftLowerArm.OriginalSize [Vector3Value] = 0.7785708904266357, 1.375260353088379, 1.0555555820465088
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.Head.FaceFrontAttachment.OriginalPosition [Vector3Value] = -0.017426490783691406, 0.05762004852294922, -0.5804443359375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.Head.HatAttachment.OriginalPosition [Vector3Value] = 0.030094623565673828, 0.5569863319396973, -0.12120819091796875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.Head.HairAttachment.OriginalPosition [Vector3Value] = 0.030094623565673828, 0.5569863319396973, -0.12120819091796875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.Head.FaceCenterAttachment.OriginalPosition [Vector3Value] = 0.008161067962646484, -0.03129243850708008, -0.12120819091796875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.Head.NeckRigAttachment.OriginalPosition [Vector3Value] = -0.006978034973144531, -0.5109663009643555, -0.03513336181640625
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.Head.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.Head.OriginalSize [Vector3Value] = 1.2927665710449219, 1.2657119035720825, 1.1629010438919067
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightUpperLeg.RightKneeRigAttachment.OriginalPosition [Vector3Value] = 0.02769613265991211, -0.739936113357544, -0.010772705078125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightUpperLeg.RightHipRigAttachment.OriginalPosition [Vector3Value] = 0.032134056091308594, 0.04452633857727051, 0.01615142822265625
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightUpperLeg.OriginalSize [Vector3Value] = 0.7807600498199463, 1.4273200035095215, 0.8535997867584229
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightUpperLeg.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftFoot.LeftFootAttachment.OriginalPosition [Vector3Value] = -0.003119945526123047, -0.21742463111877441, -0.12396240234375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftFoot.LeftAnkleRigAttachment.OriginalPosition [Vector3Value] = -0.011073589324951172, 0.16520190238952637, 0.20654296875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftFoot.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftFoot.OriginalSize [Vector3Value] = 0.7213901877403259, 0.47180503606796265, 1.2430001497268677
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LowerTorso.RightHipRigAttachment.OriginalPosition [Vector3Value] = 0.4225144386291504, -0.4616837501525879, 0.00624847412109375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LowerTorso.WaistRigAttachment.OriginalPosition [Vector3Value] = 0.005880832672119141, 0.19405508041381836, -0.04228973388671875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LowerTorso.LeftHipRigAttachment.OriginalPosition [Vector3Value] = -0.41466379165649414, -0.4496896266937256, 0.0126800537109375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LowerTorso.WaistFrontAttachment.OriginalPosition [Vector3Value] = 0.020885467529296875, -0.16929388046264648, -0.5186996459960938
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LowerTorso.WaistBackAttachment.OriginalPosition [Vector3Value] = 0.055983543395996094, -1.1200056076049805, 0.5042037963867188
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LowerTorso.WaistCenterAttachment.OriginalPosition [Vector3Value] = 0.038434505462646484, -0.19259214401245117, -0.0072479248046875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LowerTorso.RootRigAttachment.OriginalPosition [Vector3Value] = 0.011951446533203125, -0.4046454429626465, 0.01448822021484375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LowerTorso.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LowerTorso.OriginalSize [Vector3Value] = 1.6722402572631836, 0.43187999725341797, 1.0373995304107666
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightHand.RightGripAttachment.OriginalPosition [Vector3Value] = 0.013912677764892578, -0.021442413330078125, -0.06960296630859375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightHand.RightWristRigAttachment.OriginalPosition [Vector3Value] = -0.021552562713623047, 0.27097272872924805, 0.08986663818359375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightHand.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightHand.OriginalSize [Vector3Value] = 0.7352612018585205, 0.8693788051605225, 0.8920970559120178
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftLowerLeg.LeftAnkleRigAttachment.OriginalPosition [Vector3Value] = -0.011073589324951172, -0.31342244148254395, 0.07784271240234375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftLowerLeg.LeftKneeRigAttachment.OriginalPosition [Vector3Value] = 0.005964756011962891, 0.2818746566772461, 0.0593109130859375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftLowerLeg.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftLowerLeg.OriginalSize [Vector3Value] = 0.7213901877403259, 0.6502041220664978, 0.9855996370315552
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.UpperTorso.OriginalSize [Vector3Value] = 1.8390789031982422, 1.6142585277557373, 1.0732996463775635
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.UpperTorso.NeckRigAttachment.OriginalPosition [Vector3Value] = 0.05999326705932617, 0.7984185218811035, -0.0182342529296875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.UpperTorso.LeftShoulderRigAttachment.JointRotation.OriginalPosition [Vector3Value] = -0.8893833160400391, 0.9814949035644531, 0.048867255449295044
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.UpperTorso.LeftShoulderRigAttachment.OriginalPosition [Vector3Value] = -0.927065372467041, 0.49938344955444336, 0.0595703125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.UpperTorso.RightShoulderRigAttachment.JointRotation.OriginalPosition [Vector3Value] = 0.9723857641220093, 0.9656375646591187, 0.041934866458177567
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.UpperTorso.RightShoulderRigAttachment.OriginalPosition [Vector3Value] = 0.9347038269042969, 0.48352622985839844, 0.05263519287109375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.UpperTorso.BodyFrontAttachment.OriginalPosition [Vector3Value] = 0.017532825469970703, -0.08359718322753906, -0.52215576171875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.UpperTorso.BodyBackAttachment.OriginalPosition [Vector3Value] = 0.032105445861816406, -0.5994338989257812, 0.536651611328125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.UpperTorso.LeftCollarAttachment.OriginalPosition [Vector3Value] = -0.7040886878967285, 0.776848316192627, 0.0289764404296875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.UpperTorso.RightCollarAttachment.OriginalPosition [Vector3Value] = 0.8033103942871094, 0.7579550743103027, 0.007843017578125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.UpperTorso.NeckAttachment.OriginalPosition [Vector3Value] = 0.0563812255859375, 0.8061132431030273, -0.0391082763671875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.UpperTorso.WaistRigAttachment.OriginalPosition [Vector3Value] = 0.005881786346435547, -0.7717452049255371, -0.00293731689453125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.UpperTorso.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftUpperLeg.LeftKneeRigAttachment.OriginalPosition [Vector3Value] = -0.023725509643554688, -0.723456859588623, -0.006683349609375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftUpperLeg.LeftHipRigAttachment.OriginalPosition [Vector3Value] = -0.024278640747070312, 0.05652022361755371, 0.0225830078125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftUpperLeg.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftUpperLeg.OriginalSize [Vector3Value] = 0.7807701826095581, 1.4273200035095215, 0.8535997867584229
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightUpperArm.RightElbowRigAttachment.OriginalPosition [Vector3Value] = 0.1840519905090332, -0.3715662956237793, 0.0511016845703125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightUpperArm.RightShoulderAttachment.OriginalPosition [Vector3Value] = 0.042766571044921875, 0.5343184471130371, -0.19842529296875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightUpperArm.RightShoulderRigAttachment.JointRotation.OriginalPosition [Vector3Value] = -0.3074544072151184, 0.8246937990188599, 0.1090126782655716
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightUpperArm.RightShoulderRigAttachment.OriginalPosition [Vector3Value] = -0.22411441802978516, 0.30146360397338867, -0.04120635986328125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightUpperArm.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightUpperArm.OriginalSize [Vector3Value] = 0.8786242008209229, 1.0868799686431885, 0.7590007781982422
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightLowerArm.RightWristRigAttachment.OriginalPosition [Vector3Value] = 0.08839750289916992, -0.5179696083068848, -0.2491912841796875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightLowerArm.RightElbowRigAttachment.OriginalPosition [Vector3Value] = -0.07538223266601562, 0.5523443222045898, 0.203277587890625
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightLowerArm.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightLowerArm.OriginalSize [Vector3Value] = 0.7785708904266357, 1.375260353088379, 1.0555555820465088
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightFoot.RightFootAttachment.OriginalPosition [Vector3Value] = 0.00020313262939453125, -0.22424733638763428, -0.13706207275390625
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightFoot.RightAnkleRigAttachment.OriginalPosition [Vector3Value] = -0.0016841888427734375, 0.17009592056274414, 0.1970672607421875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightFoot.OriginalSize [Vector3Value] = 0.7213901281356812, 0.47180473804473877, 1.2430001497268677
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.RightFoot.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftUpperArm.LeftElbowRigAttachment.OriginalPosition [Vector3Value] = -0.1723613739013672, -0.4013066291809082, 0.02407073974609375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftUpperArm.LeftShoulderAttachment.OriginalPosition [Vector3Value] = -0.0426182746887207, 0.5419492721557617, -0.20020294189453125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftUpperArm.LeftShoulderRigAttachment.JointRotation.OriginalPosition [Vector3Value] = 0.2880459427833557, 0.8351815938949585, 0.11789514124393463
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftUpperArm.LeftShoulderRigAttachment.OriginalPosition [Vector3Value] = 0.20461034774780273, 0.3173213005065918, -0.03427886962890625
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftUpperArm.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftUpperArm.OriginalSize [Vector3Value] = 0.8786242008209229, 1.0868799686431885, 0.7590007781982422
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftHand.LeftGripAttachment.OriginalPosition [Vector3Value] = -0.0238189697265625, -0.034438133239746094, 0.00502777099609375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftHand.LeftWristRigAttachment.OriginalPosition [Vector3Value] = 0.025477886199951172, 0.2423717975616455, 0.1341552734375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftHand.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.LeftHand.OriginalSize [Vector3Value] = 0.7352612018585205, 0.8693788051605225, 0.7902729511260986
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.HumanoidRootPart.RootRigAttachment.OriginalPosition [Vector3Value] = 0, -0.9429616332054138, 0
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.HumanoidRootPart.OriginalSize [Vector3Value] = 2, 2, 1
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.Humanoid.BodyProportionScale [NumberValue] = 0
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.Humanoid.BodyWidthScale [NumberValue] = 1
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.Humanoid.BodyHeightScale [NumberValue] = 1
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.Humanoid.BodyTypeScale [NumberValue] = 0
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.Humanoid.BodyDepthScale [NumberValue] = 1
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.Humanoid.HeadScale [NumberValue] = 1
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.BoySpaceHair.Handle.HatAttachment.OriginalPosition [Vector3Value] = 8.658389560878277e-09, 0.40000009536743164, -0.15027225017547607
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.StandIn.BoySpaceHair.Handle.OriginalSize [Vector3Value] = 1.7505074739456177, 1.7085075378417969, 1.9756484031677246
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightLowerLeg.RightAnkleRigAttachment.OriginalPosition [Vector3Value] = -0.0016794204711914062, -0.30852842330932617, 0.06836700439453125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightLowerLeg.RightKneeRigAttachment.OriginalPosition [Vector3Value] = -0.0019941329956054688, 0.2653954029083252, 0.0552215576171875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightLowerLeg.OriginalSize [Vector3Value] = 0.7213801145553589, 0.6502041220664978, 0.9855996370315552
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightLowerLeg.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftLowerArm.LeftWristRigAttachment.OriginalPosition [Vector3Value] = -0.0844721794128418, -0.5465703010559082, -0.25582122802734375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftLowerArm.LeftElbowRigAttachment.OriginalPosition [Vector3Value] = 0.08707237243652344, 0.5226044654846191, 0.17624664306640625
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftLowerArm.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftLowerArm.OriginalSize [Vector3Value] = 0.7785708904266357, 1.375260353088379, 1.0555555820465088
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.Head.FaceFrontAttachment.OriginalPosition [Vector3Value] = -0.017426490783691406, 0.05762004852294922, -0.5804443359375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.Head.HatAttachment.OriginalPosition [Vector3Value] = 0.030094623565673828, 0.5569863319396973, -0.12120819091796875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.Head.HairAttachment.OriginalPosition [Vector3Value] = 0.030094623565673828, 0.5569863319396973, -0.12120819091796875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.Head.FaceCenterAttachment.OriginalPosition [Vector3Value] = 0.008161067962646484, -0.03129243850708008, -0.12120819091796875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.Head.NeckRigAttachment.OriginalPosition [Vector3Value] = -0.006978034973144531, -0.5109663009643555, -0.03513336181640625
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.Head.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.Head.OriginalSize [Vector3Value] = 1.2927665710449219, 1.2657119035720825, 1.1629010438919067
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightUpperLeg.RightKneeRigAttachment.OriginalPosition [Vector3Value] = 0.02769613265991211, -0.739936113357544, -0.010772705078125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightUpperLeg.RightHipRigAttachment.OriginalPosition [Vector3Value] = 0.032134056091308594, 0.04452633857727051, 0.01615142822265625
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightUpperLeg.OriginalSize [Vector3Value] = 0.7807600498199463, 1.4273200035095215, 0.8535997867584229
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightUpperLeg.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftFoot.LeftFootAttachment.OriginalPosition [Vector3Value] = -0.003119945526123047, -0.21742463111877441, -0.12396240234375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftFoot.LeftAnkleRigAttachment.OriginalPosition [Vector3Value] = -0.011073589324951172, 0.16520190238952637, 0.20654296875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftFoot.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftFoot.OriginalSize [Vector3Value] = 0.7213901877403259, 0.47180503606796265, 1.2430001497268677
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LowerTorso.RightHipRigAttachment.OriginalPosition [Vector3Value] = 0.4225144386291504, -0.4616837501525879, 0.00624847412109375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LowerTorso.WaistRigAttachment.OriginalPosition [Vector3Value] = 0.005880832672119141, 0.19405508041381836, -0.04228973388671875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LowerTorso.LeftHipRigAttachment.OriginalPosition [Vector3Value] = -0.41466379165649414, -0.4496896266937256, 0.0126800537109375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LowerTorso.WaistFrontAttachment.OriginalPosition [Vector3Value] = 0.020885467529296875, -0.16929388046264648, -0.5186996459960938
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LowerTorso.WaistBackAttachment.OriginalPosition [Vector3Value] = 0.055983543395996094, -1.1200056076049805, 0.5042037963867188
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LowerTorso.WaistCenterAttachment.OriginalPosition [Vector3Value] = 0.038434505462646484, -0.19259214401245117, -0.0072479248046875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LowerTorso.RootRigAttachment.OriginalPosition [Vector3Value] = 0.011951446533203125, -0.4046454429626465, 0.01448822021484375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LowerTorso.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LowerTorso.OriginalSize [Vector3Value] = 1.6722402572631836, 0.43187999725341797, 1.0373995304107666
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightHand.RightGripAttachment.OriginalPosition [Vector3Value] = 0.013912677764892578, -0.021442413330078125, -0.06960296630859375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightHand.RightWristRigAttachment.OriginalPosition [Vector3Value] = -0.021552562713623047, 0.27097272872924805, 0.08986663818359375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightHand.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightHand.OriginalSize [Vector3Value] = 0.7352612018585205, 0.8693788051605225, 0.8920970559120178
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftLowerLeg.LeftAnkleRigAttachment.OriginalPosition [Vector3Value] = -0.011073589324951172, -0.31342244148254395, 0.07784271240234375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftLowerLeg.LeftKneeRigAttachment.OriginalPosition [Vector3Value] = 0.005964756011962891, 0.2818746566772461, 0.0593109130859375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftLowerLeg.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftLowerLeg.OriginalSize [Vector3Value] = 0.7213901877403259, 0.6502041220664978, 0.9855996370315552
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.UpperTorso.OriginalSize [Vector3Value] = 1.8390789031982422, 1.6142585277557373, 1.0732996463775635
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.UpperTorso.NeckRigAttachment.OriginalPosition [Vector3Value] = 0.05999326705932617, 0.7984185218811035, -0.0182342529296875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.UpperTorso.LeftShoulderRigAttachment.JointRotation.OriginalPosition [Vector3Value] = -0.8893833160400391, 0.9814949035644531, 0.048867255449295044
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.UpperTorso.LeftShoulderRigAttachment.OriginalPosition [Vector3Value] = -0.927065372467041, 0.49938344955444336, 0.0595703125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.UpperTorso.RightShoulderRigAttachment.JointRotation.OriginalPosition [Vector3Value] = 0.9723857641220093, 0.9656375646591187, 0.041934866458177567
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.UpperTorso.RightShoulderRigAttachment.OriginalPosition [Vector3Value] = 0.9347038269042969, 0.48352622985839844, 0.05263519287109375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.UpperTorso.BodyFrontAttachment.OriginalPosition [Vector3Value] = 0.017532825469970703, -0.08359718322753906, -0.52215576171875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.UpperTorso.BodyBackAttachment.OriginalPosition [Vector3Value] = 0.032105445861816406, -0.5994338989257812, 0.536651611328125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.UpperTorso.LeftCollarAttachment.OriginalPosition [Vector3Value] = -0.7040886878967285, 0.776848316192627, 0.0289764404296875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.UpperTorso.RightCollarAttachment.OriginalPosition [Vector3Value] = 0.8033103942871094, 0.7579550743103027, 0.007843017578125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.UpperTorso.NeckAttachment.OriginalPosition [Vector3Value] = 0.0563812255859375, 0.8061132431030273, -0.0391082763671875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.UpperTorso.WaistRigAttachment.OriginalPosition [Vector3Value] = 0.005881786346435547, -0.7717452049255371, -0.00293731689453125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.UpperTorso.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftUpperLeg.LeftKneeRigAttachment.OriginalPosition [Vector3Value] = -0.023725509643554688, -0.723456859588623, -0.006683349609375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftUpperLeg.LeftHipRigAttachment.OriginalPosition [Vector3Value] = -0.024278640747070312, 0.05652022361755371, 0.0225830078125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftUpperLeg.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftUpperLeg.OriginalSize [Vector3Value] = 0.7807701826095581, 1.4273200035095215, 0.8535997867584229
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightUpperArm.RightElbowRigAttachment.OriginalPosition [Vector3Value] = 0.1840519905090332, -0.3715662956237793, 0.0511016845703125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightUpperArm.RightShoulderAttachment.OriginalPosition [Vector3Value] = 0.042766571044921875, 0.5343184471130371, -0.19842529296875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightUpperArm.RightShoulderRigAttachment.JointRotation.OriginalPosition [Vector3Value] = -0.3074544072151184, 0.8246937990188599, 0.1090126782655716
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightUpperArm.RightShoulderRigAttachment.OriginalPosition [Vector3Value] = -0.22411441802978516, 0.30146360397338867, -0.04120635986328125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightUpperArm.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightUpperArm.OriginalSize [Vector3Value] = 0.8786242008209229, 1.0868799686431885, 0.7590007781982422
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightLowerArm.RightWristRigAttachment.OriginalPosition [Vector3Value] = 0.08839750289916992, -0.5179696083068848, -0.2491912841796875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightLowerArm.RightElbowRigAttachment.OriginalPosition [Vector3Value] = -0.07538223266601562, 0.5523443222045898, 0.203277587890625
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightLowerArm.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightLowerArm.OriginalSize [Vector3Value] = 0.7785708904266357, 1.375260353088379, 1.0555555820465088
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightFoot.RightFootAttachment.OriginalPosition [Vector3Value] = 0.00020313262939453125, -0.22424733638763428, -0.13706207275390625
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightFoot.RightAnkleRigAttachment.OriginalPosition [Vector3Value] = -0.0016841888427734375, 0.17009592056274414, 0.1970672607421875
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightFoot.OriginalSize [Vector3Value] = 0.7213901281356812, 0.47180473804473877, 1.2430001497268677
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.RightFoot.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftUpperArm.LeftElbowRigAttachment.OriginalPosition [Vector3Value] = -0.1723613739013672, -0.4013066291809082, 0.02407073974609375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftUpperArm.LeftShoulderAttachment.OriginalPosition [Vector3Value] = -0.0426182746887207, 0.5419492721557617, -0.20020294189453125
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftUpperArm.LeftShoulderRigAttachment.JointRotation.OriginalPosition [Vector3Value] = 0.2880459427833557, 0.8351815938949585, 0.11789514124393463
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftUpperArm.LeftShoulderRigAttachment.OriginalPosition [Vector3Value] = 0.20461034774780273, 0.3173213005065918, -0.03427886962890625
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftUpperArm.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftUpperArm.OriginalSize [Vector3Value] = 0.8786242008209229, 1.0868799686431885, 0.7590007781982422
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftHand.LeftGripAttachment.OriginalPosition [Vector3Value] = -0.0238189697265625, -0.034438133239746094, 0.00502777099609375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftHand.LeftWristRigAttachment.OriginalPosition [Vector3Value] = 0.025477886199951172, 0.2423717975616455, 0.1341552734375
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftHand.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.LeftHand.OriginalSize [Vector3Value] = 0.7352612018585205, 0.8693788051605225, 0.7902729511260986
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.HumanoidRootPart.RootRigAttachment.OriginalPosition [Vector3Value] = 0, -0.9429616332054138, 0
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.HumanoidRootPart.OriginalSize [Vector3Value] = 2, 2, 1
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.Humanoid.BodyProportionScale [NumberValue] = 0
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.Humanoid.BodyWidthScale [NumberValue] = 1
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.Humanoid.BodyHeightScale [NumberValue] = 1
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.Humanoid.BodyTypeScale [NumberValue] = 0
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.Humanoid.BodyDepthScale [NumberValue] = 1
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.Humanoid.HeadScale [NumberValue] = 1
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.BoySpaceHair.Handle.HatAttachment.OriginalPosition [Vector3Value] = 8.658389560878277e-09, 0.40000009536743164, -0.15027225017547607
+    * Players.Hieveryone_4555.PlayerGui.StandInPortraits.Outfit.ClockworkStandIn.BoySpaceHair.Handle.OriginalSize [Vector3Value] = 1.7505074739456177, 1.7085075378417969, 1.9756484031677246
+    * Players.Hieveryone_4555.PlayerGui.CoolThings [Folder]
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuShop.Content.StarterPack.Icons [Folder]
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuShop.Content.Passes.DoubleCash.Background [Folder]
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuShop.Content.Passes.MonsterSlots.Background [Folder]
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuShop.Content.Passes.MonsterSpeedBoost.Background [Folder]
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuShop.Content.Cash.Products.HugeCashPack.Background [Folder]
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuShop.Content.Cash.Products.SmallCashPack.Background [Folder]
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuShop.Content.Cash.Products.MediumCashPack.Background [Folder]
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuShop.Content.Cash.Products.BigCashPack.Background [Folder]
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightLowerLeg.RightAnkleRigAttachment.OriginalPosition [Vector3Value] = -0.0016794204711914062, -0.30852842330932617, 0.06836700439453125
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightLowerLeg.RightKneeRigAttachment.OriginalPosition [Vector3Value] = -0.0019941329956054688, 0.2653954029083252, 0.0552215576171875
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightLowerLeg.OriginalSize [Vector3Value] = 0.7213801145553589, 0.6502041220664978, 0.9855996370315552
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightLowerLeg.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftLowerArm.LeftWristRigAttachment.OriginalPosition [Vector3Value] = -0.0844721794128418, -0.5465703010559082, -0.25582122802734375
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftLowerArm.LeftElbowRigAttachment.OriginalPosition [Vector3Value] = 0.08707237243652344, 0.5226044654846191, 0.17624664306640625
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftLowerArm.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftLowerArm.OriginalSize [Vector3Value] = 0.7785708904266357, 1.375260353088379, 1.0555555820465088
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.Head.FaceFrontAttachment.OriginalPosition [Vector3Value] = -0.017426490783691406, 0.05762004852294922, -0.5804443359375
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.Head.HatAttachment.OriginalPosition [Vector3Value] = 0.030094623565673828, 0.5569863319396973, -0.12120819091796875
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.Head.HairAttachment.OriginalPosition [Vector3Value] = 0.030094623565673828, 0.5569863319396973, -0.12120819091796875
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.Head.FaceCenterAttachment.OriginalPosition [Vector3Value] = 0.008161067962646484, -0.03129243850708008, -0.12120819091796875
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.Head.NeckRigAttachment.OriginalPosition [Vector3Value] = -0.006978034973144531, -0.5109663009643555, -0.03513336181640625
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.Head.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.Head.OriginalSize [Vector3Value] = 1.2927665710449219, 1.2657119035720825, 1.1629010438919067
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightUpperLeg.RightKneeRigAttachment.OriginalPosition [Vector3Value] = 0.02769613265991211, -0.739936113357544, -0.010772705078125
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightUpperLeg.RightHipRigAttachment.OriginalPosition [Vector3Value] = 0.032134056091308594, 0.04452633857727051, 0.01615142822265625
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightUpperLeg.OriginalSize [Vector3Value] = 0.7807600498199463, 1.4273200035095215, 0.8535997867584229
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightUpperLeg.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftFoot.LeftFootAttachment.OriginalPosition [Vector3Value] = -0.003119945526123047, -0.21742463111877441, -0.12396240234375
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftFoot.LeftAnkleRigAttachment.OriginalPosition [Vector3Value] = -0.011073589324951172, 0.16520190238952637, 0.20654296875
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftFoot.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftFoot.OriginalSize [Vector3Value] = 0.7213901877403259, 0.47180503606796265, 1.2430001497268677
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LowerTorso.RightHipRigAttachment.OriginalPosition [Vector3Value] = 0.4225144386291504, -0.4616837501525879, 0.00624847412109375
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LowerTorso.WaistRigAttachment.OriginalPosition [Vector3Value] = 0.005880832672119141, 0.19405508041381836, -0.04228973388671875
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LowerTorso.LeftHipRigAttachment.OriginalPosition [Vector3Value] = -0.41466379165649414, -0.4496896266937256, 0.0126800537109375
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LowerTorso.WaistFrontAttachment.OriginalPosition [Vector3Value] = 0.020885467529296875, -0.16929388046264648, -0.5186996459960938
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LowerTorso.WaistBackAttachment.OriginalPosition [Vector3Value] = 0.055983543395996094, -1.1200056076049805, 0.5042037963867188
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LowerTorso.WaistCenterAttachment.OriginalPosition [Vector3Value] = 0.038434505462646484, -0.19259214401245117, -0.0072479248046875
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LowerTorso.RootRigAttachment.OriginalPosition [Vector3Value] = 0.011951446533203125, -0.4046454429626465, 0.01448822021484375
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LowerTorso.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LowerTorso.OriginalSize [Vector3Value] = 1.6722402572631836, 0.43187999725341797, 1.0373995304107666
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightHand.RightGripAttachment.OriginalPosition [Vector3Value] = 0.013912677764892578, -0.021442413330078125, -0.06960296630859375
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightHand.RightWristRigAttachment.OriginalPosition [Vector3Value] = -0.021552562713623047, 0.27097272872924805, 0.08986663818359375
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightHand.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightHand.OriginalSize [Vector3Value] = 0.7352612018585205, 0.8693788051605225, 0.8920970559120178
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftLowerLeg.LeftAnkleRigAttachment.OriginalPosition [Vector3Value] = -0.011073589324951172, -0.31342244148254395, 0.07784271240234375
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftLowerLeg.LeftKneeRigAttachment.OriginalPosition [Vector3Value] = 0.005964756011962891, 0.2818746566772461, 0.0593109130859375
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftLowerLeg.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftLowerLeg.OriginalSize [Vector3Value] = 0.7213901877403259, 0.6502041220664978, 0.9855996370315552
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.UpperTorso.OriginalSize [Vector3Value] = 1.8390789031982422, 1.6142585277557373, 1.0732996463775635
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.UpperTorso.NeckRigAttachment.OriginalPosition [Vector3Value] = 0.05999326705932617, 0.7984185218811035, -0.0182342529296875
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.UpperTorso.LeftShoulderRigAttachment.JointRotation.OriginalPosition [Vector3Value] = -0.8893833160400391, 0.9814949035644531, 0.048867255449295044
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.UpperTorso.LeftShoulderRigAttachment.OriginalPosition [Vector3Value] = -0.927065372467041, 0.49938344955444336, 0.0595703125
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.UpperTorso.RightShoulderRigAttachment.JointRotation.OriginalPosition [Vector3Value] = 0.9723857641220093, 0.9656375646591187, 0.041934866458177567
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.UpperTorso.RightShoulderRigAttachment.OriginalPosition [Vector3Value] = 0.9347038269042969, 0.48352622985839844, 0.05263519287109375
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.UpperTorso.BodyFrontAttachment.OriginalPosition [Vector3Value] = 0.017532825469970703, -0.08359718322753906, -0.52215576171875
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.UpperTorso.BodyBackAttachment.OriginalPosition [Vector3Value] = 0.032105445861816406, -0.5994338989257812, 0.536651611328125
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.UpperTorso.LeftCollarAttachment.OriginalPosition [Vector3Value] = -0.7040886878967285, 0.776848316192627, 0.0289764404296875
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.UpperTorso.RightCollarAttachment.OriginalPosition [Vector3Value] = 0.8033103942871094, 0.7579550743103027, 0.007843017578125
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.UpperTorso.NeckAttachment.OriginalPosition [Vector3Value] = 0.0563812255859375, 0.8061132431030273, -0.0391082763671875
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.UpperTorso.WaistRigAttachment.OriginalPosition [Vector3Value] = 0.005881786346435547, -0.7717452049255371, -0.00293731689453125
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.UpperTorso.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftUpperLeg.LeftKneeRigAttachment.OriginalPosition [Vector3Value] = -0.023725509643554688, -0.723456859588623, -0.006683349609375
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftUpperLeg.LeftHipRigAttachment.OriginalPosition [Vector3Value] = -0.024278640747070312, 0.05652022361755371, 0.0225830078125
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftUpperLeg.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftUpperLeg.OriginalSize [Vector3Value] = 0.7807701826095581, 1.4273200035095215, 0.8535997867584229
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightUpperArm.RightElbowRigAttachment.OriginalPosition [Vector3Value] = 0.1840519905090332, -0.3715662956237793, 0.0511016845703125
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightUpperArm.RightShoulderAttachment.OriginalPosition [Vector3Value] = 0.042766571044921875, 0.5343184471130371, -0.19842529296875
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightUpperArm.RightShoulderRigAttachment.JointRotation.OriginalPosition [Vector3Value] = -0.3074544072151184, 0.8246937990188599, 0.1090126782655716
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightUpperArm.RightShoulderRigAttachment.OriginalPosition [Vector3Value] = -0.22411441802978516, 0.30146360397338867, -0.04120635986328125
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightUpperArm.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightUpperArm.OriginalSize [Vector3Value] = 0.8786242008209229, 1.0868799686431885, 0.7590007781982422
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightLowerArm.RightWristRigAttachment.OriginalPosition [Vector3Value] = 0.08839750289916992, -0.5179696083068848, -0.2491912841796875
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightLowerArm.RightElbowRigAttachment.OriginalPosition [Vector3Value] = -0.07538223266601562, 0.5523443222045898, 0.203277587890625
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightLowerArm.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightLowerArm.OriginalSize [Vector3Value] = 0.7785708904266357, 1.375260353088379, 1.0555555820465088
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightFoot.RightFootAttachment.OriginalPosition [Vector3Value] = 0.00020313262939453125, -0.22424733638763428, -0.13706207275390625
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightFoot.RightAnkleRigAttachment.OriginalPosition [Vector3Value] = -0.0016841888427734375, 0.17009592056274414, 0.1970672607421875
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightFoot.OriginalSize [Vector3Value] = 0.7213901281356812, 0.47180473804473877, 1.2430001497268677
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.RightFoot.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftUpperArm.LeftElbowRigAttachment.OriginalPosition [Vector3Value] = -0.1723613739013672, -0.4013066291809082, 0.02407073974609375
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftUpperArm.LeftShoulderAttachment.OriginalPosition [Vector3Value] = -0.0426182746887207, 0.5419492721557617, -0.20020294189453125
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftUpperArm.LeftShoulderRigAttachment.JointRotation.OriginalPosition [Vector3Value] = 0.2880459427833557, 0.8351815938949585, 0.11789514124393463
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftUpperArm.LeftShoulderRigAttachment.OriginalPosition [Vector3Value] = 0.20461034774780273, 0.3173213005065918, -0.03427886962890625
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftUpperArm.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftUpperArm.OriginalSize [Vector3Value] = 0.8786242008209229, 1.0868799686431885, 0.7590007781982422
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftHand.LeftGripAttachment.OriginalPosition [Vector3Value] = -0.0238189697265625, -0.034438133239746094, 0.00502777099609375
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftHand.LeftWristRigAttachment.OriginalPosition [Vector3Value] = 0.025477886199951172, 0.2423717975616455, 0.1341552734375
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftHand.AvatarPartScaleType [StringValue] = Classic
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.LeftHand.OriginalSize [Vector3Value] = 0.7352612018585205, 0.8693788051605225, 0.7902729511260986
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.HumanoidRootPart.RootRigAttachment.OriginalPosition [Vector3Value] = 0, -0.9429616332054138, 0
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.HumanoidRootPart.OriginalSize [Vector3Value] = 2, 2, 1
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.Humanoid.BodyProportionScale [NumberValue] = 0
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.Humanoid.BodyWidthScale [NumberValue] = 1
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.Humanoid.BodyHeightScale [NumberValue] = 1
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.Humanoid.BodyTypeScale [NumberValue] = 0
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.Humanoid.BodyDepthScale [NumberValue] = 1
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.Humanoid.HeadScale [NumberValue] = 1
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.BoySpaceHair.Handle.HatAttachment.OriginalPosition [Vector3Value] = 8.658389560878277e-09, 0.40000009536743164, -0.15027225017547607
+    * Players.Hieveryone_4555.PlayerGui.MainUI.MenuMonsters.Content.StandIn.Icon.StandInPortrait.WorldModel.StandIn.BoySpaceHair.Handle.OriginalSize [Vector3Value] = 1.7505074739456177, 1.7085075378417969, 1.9756484031677246
+    * Players.Hieveryone_4555.PlayerGui.MainUI.ButtonsRight-.StarterPack.Icons [Folder]
+    * Players.Hieveryone_4555.PlayerGui.MainUI.ButtonsRight.StarterPack.Icons [Folder]
+    * Players.Hieveryone_4555.PlayerGui.ConfettiGui.Sizes [Folder]
+    * Players.Hieveryone_4555.PlayerGui.ConfettiGui.Container [Folder]
+    * Players.Hieveryone_4555.PlayerGui.New2 [Folder]
+    * Players.Hieveryone_4555.Backpack.Hammer [Tool]
+    * Players.Hieveryone_4555.leaderstats [Folder]
+    * Players.Hieveryone_4555.leaderstats.Cash [IntValue] = 737
+    * Players.Hieveryone_4555.leaderstats.Rebirths [IntValue] = 0
+- Player: lautaro_martinez2267 | Team: nil
+    * Players.lautaro_martinez2267.leaderstats [Folder]
+    * Players.lautaro_martinez2267.leaderstats.Cash [IntValue] = 0
+    * Players.lautaro_martinez2267.leaderstats.Rebirths [IntValue] = 0
+    * Players.lautaro_martinez2267.Backpack.Hammer [Tool]
+- Player: Muhammad122ARY | Team: nil
+    * Players.Muhammad122ARY.leaderstats [Folder]
+    * Players.Muhammad122ARY.leaderstats.Cash [IntValue] = 11112884
+    * Players.Muhammad122ARY.leaderstats.Rebirths [IntValue] = 5
+    * Players.Muhammad122ARY.Backpack.Hammer [Tool]
+- Player: keroppi_75961 | Team: nil
+    * Players.keroppi_75961.leaderstats [Folder]
+    * Players.keroppi_75961.leaderstats.Cash [IntValue] = 0
+    * Players.keroppi_75961.leaderstats.Rebirths [IntValue] = 0
+    * Players.keroppi_75961.Backpack.Hammer [Tool]
+
+[3] WORKSPACE (Folders, Models, Items):
+- Camera [Camera]
+  - AudioListener [AudioListener]
+    - Wire [Wire]
+- Island [Folder]
+  - Bases [Folder]
+    - Base_05 [Model]
+      - Decor [Folder]
+      - Floors [Folder]
+      - Plots [Folder]
+        - Plot_02_01 [Folder]
+        - Plot_07_03 [Folder]
+        - Plot_07_00 [Folder]
+        - Plot_02_00 [Folder]
+        - Plot_06_00 [Folder]
+        - Plot_07_05 [Folder]
+        - Plot_07_04 [Folder]
+        - Plot_02_05 [Folder]
+        - Plot_04_06 [Folder]
+        - Plot_07_06 [Folder]
+        - Plot_05_04 [Folder]
+        - Plot_00_01 [Folder]
+        - Plot_00_00 [Folder]
+        - Plot_05_01 [Folder]
+        - Plot_07_01 [Folder]
+        - Plot_04_02 [Folder]
+        - Plot_01_03 [Folder]
+        - Plot_03_00 [Folder]
+        - Plot_05_05 [Folder]
+        - Plot_05_06 [Folder]
+        - Plot_03_05 [Folder]
+        - Plot_00_05 [Folder]
+        - Plot_06_02 [Folder]
+        - Plot_05_00 [Folder]
+        - Plot_02_02 [Folder]
+        - Plot_04_03 [Folder]
+        - Plot_01_04 [Folder]
+        - Plot_04_05 [Folder]
+        - Plot_01_00 [Folder]
+        - Plot_06_05 [Folder]
+        - Plot_02_03 [Folder]
+        - Plot_02_04 [Folder]
+        - Plot_05_03 [Folder]
+        - Plot_04_01 [Folder]
+        - Plot_06_01 [Folder]
+        - Plot_06_06 [Folder]
+        - Plot_00_04 [Folder]
+        - Plot_03_02 [Folder]
+        - Plot_00_03 [Folder]
+        - Plot_04_00 [Folder]
+        - Plot_04_04 [Folder]
+        - Plot_05_02 [Folder]
+        - Plot_03_06 [Folder]
+        - Plot_03_03 [Folder]
+        - Plot_06_03 [Folder]
+        - Plot_00_02 [Folder]
+        - Plot_03_04 [Folder]
+        - Plot_07_02 [Folder]
+        - Plot_03_01 [Folder]
+        - Plot_01_02 [Folder]
+        - Plot_01_05 [Folder]
+        - Plot_06_04 [Folder]
+        - Plot_01_01 [Folder]
+        - Plot_01_06 [Folder]
+        - Plot_02_06 [Folder]
+        - Plot_00_06 [Folder]
+      - PersistentTeleportPoint [Model]
+      - CaptainCroakStand [Model]
+        - Stand_Captain_Croak [Model]
+        - MonsterDisplay [Model]
+        - Tablet_Captain_Croak [Model]
+      - TabletBaseManager [Model]
+      - Model [Model]
+      - Tablet [Model]
+    - Base_03 [Model]
+      - Plots [Folder]
+        - Plot_00_01 [Folder]
+        - Plot_06_04 [Folder]
+        - Plot_07_05 [Folder]
+        - Plot_01_05 [Folder]
+        - Plot_01_03 [Folder]
+        - Plot_00_03 [Folder]
+        - Plot_01_04 [Folder]
+        - Plot_04_04 [Folder]
+        - Plot_06_03 [Folder]
+        - Plot_01_00 [Folder]
+        - Plot_03_05 [Folder]
+        - Plot_06_05 [Folder]
+        - Plot_07_00 [Folder]
+        - Plot_00_00 [Folder]
+        - Plot_05_03 [Folder]
+        - Plot_04_00 [Folder]
+        - Plot_05_00 [Folder]
+        - Plot_04_05 [Folder]
+        - Plot_04_03 [Folder]
+        - Plot_02_02 [Folder]
+        - Plot_02_05 [Folder]
+        - Plot_06_06 [Folder]
+        - Plot_02_00 [Folder]
+        - Plot_07_01 [Folder]
+        - Plot_00_06 [Folder]
+        - Plot_01_06 [Folder]
+        - Plot_03_06 [Folder]
+        - Plot_07_04 [Folder]
+        - Plot_05_06 [Folder]
+        - Plot_06_01 [Folder]
+        - Plot_07_02 [Folder]
+        - Plot_05_05 [Folder]
+        - Plot_02_04 [Folder]
+        - Plot_02_06 [Folder]
+        - Plot_02_01 [Folder]
+        - Plot_03_02 [Folder]
+        - Plot_04_06 [Folder]
+        - Plot_03_04 [Folder]
+        - Plot_04_02 [Folder]
+        - Plot_01_02 [Folder]
+        - Plot_03_00 [Folder]
+        - Plot_00_05 [Folder]
+        - Plot_06_00 [Folder]
+        - Plot_06_02 [Folder]
+        - Plot_04_01 [Folder]
+        - Plot_03_01 [Folder]
+        - Plot_05_01 [Folder]
+        - Plot_02_03 [Folder]
+        - Plot_01_01 [Folder]
+        - Plot_03_03 [Folder]
+        - Plot_07_03 [Folder]
+        - Plot_05_02 [Folder]
+        - Plot_00_02 [Folder]
+        - Plot_00_04 [Folder]
+        - Plot_05_04 [Folder]
+        - Plot_07_06 [Folder]
+      - Floors [Folder]
+      - Decor [Folder]
+      - PersistentTeleportPoint [Model]
+      - Model [Model]
+      - Builds [Folder]
+        - Plot_01_03 [Folder]
+        - Plot_02_00 [Folder]
+        - Plot_02_01 [Folder]
+        - Plot_02_02 [Folder]
+        - Plot_02_03 [Folder]
+        - Plot_02_04 [Folder]
+        - Plot_03_00 [Folder]
+        - Plot_03_01 [Folder]
+        - Plot_03_02 [Folder]
+        - Plot_03_03 [Folder]
+        - Plot_03_04 [Folder]
+        - Plot_04_00 [Folder]
+        - Plot_04_01 [Folder]
+        - Plot_04_02 [Folder]
+        - Plot_04_03 [Folder]
+        - Plot_04_04 [Folder]
+        - Plot_05_00 [Folder]
+        - Plot_05_01 [Folder]
+        - Plot_05_02 [Folder]
+        - Plot_05_03 [Folder]
+        - Plot_05_04 [Folder]
+        - Floor2_Plot_00_00 [Folder]
+        - Floor2_Plot_00_01 [Folder]
+        - Floor2_Plot_00_02 [Folder]
+        - Floor2_Plot_01_00 [Folder]
+        - Floor2_Plot_01_01 [Folder]
+        - Floor2_Plot_01_02 [Folder]
+        - Floor2_Plot_01_03 [Folder]
+        - Floor2_Plot_02_00 [Folder]
+        - Floor2_Plot_02_01 [Folder]
+        - Floor2_Plot_02_02 [Folder]
+        - Floor2_Plot_02_03 [Folder]
+        - Floor2_Plot_02_04 [Folder]
+        - Floor2_Plot_03_00 [Folder]
+        - Floor2_Plot_03_01 [Folder]
+        - Floor2_Plot_03_02 [Folder]
+        - Floor2_Plot_03_03 [Folder]
+        - Floor2_Plot_03_04 [Folder]
+        - Floor2_Plot_03_05 [Folder]
+        - Floor2_Plot_04_00 [Folder]
+        - Floor2_Plot_04_01 [Folder]
+        - Floor2_Plot_04_02 [Folder]
+        - Floor2_Plot_04_03 [Folder]
+        - Floor2_Plot_04_04 [Folder]
+        - Floor2_Plot_04_05 [Folder]
+        - Floor2_Plot_05_00 [Folder]
+        - Floor2_Plot_05_01 [Folder]
+        - Floor2_Plot_05_02 [Folder]
+        - Floor2_Plot_05_03 [Folder]
+        - Floor2_Plot_05_04 [Folder]
+        - Floor2_Plot_06_00 [Folder]
+        - Floor2_Plot_06_01 [Folder]
+      - Devices [Folder]
+        - b522a089-004a-4334-aeb1-3be66aba24d0A [Model]
+      - Monsters [Folder]
+        - MonsterSpawn_Base3_MonsterSpawn3 [Model]
+        - Monster_Base3_MonsterSpawn3 [Model]
+        - MonsterSpawn_Base3_MonsterSpawn4 [Model]
+        - Monster_Base3_MonsterSpawn2 [Model]
+        - MonsterSpawn_Base3_MonsterSpawn5 [Model]
+        - Monster_Base3_MonsterSpawn4 [Model]
+        - MonsterSpawn_Base3_MonsterSpawn2 [Model]
+        - Monster_Base3_MonsterSpawn8 [Model]
+        - Monster_Base3_MonsterSpawn5 [Model]
+        - Monster_Base3_MonsterSpawn6 [Model]
+        - MonsterSpawn_Base3_MonsterSpawn6 [Model]
+        - MonsterSpawn_Base3_MonsterSpawn8 [Model]
+        - Monster_Base3_MonsterSpawn7 [Model]
+        - MonsterSpawn_Base3_MonsterSpawn7 [Model]
+      - CaptainCroakStand [Model]
+        - Stand_Captain_Croak [Model]
+        - Tablet_Captain_Croak [Model]
+        - MonsterDisplay [Model]
+      - Tablet [Model]
+      - TabletBaseManager [Model]
+      - Npcs [Folder]
+        - Npc_a4686b38-eb91-4586-affa-99cbdebb1350_3_9 [Model]
+        - Npc_a4686b38-eb91-4586-affa-99cbdebb1350_3_17 [Model]
+        - Npc_a4686b38-eb91-4586-affa-99cbdebb1350_3_16 [Model]
+        - Npc_a4686b38-eb91-4586-affa-99cbdebb1350_3_23 [Model]
+        - Npc_a4686b38-eb91-4586-affa-99cbdebb1350_3_21 [Model]
+        - Npc_a4686b38-eb91-4586-affa-99cbdebb1350_3_25 [Model]
+        - Npc_a4686b38-eb91-4586-affa-99cbdebb1350_3_22 [Model]
+        - Npc_a4686b38-eb91-4586-affa-99cbdebb1350_3_29 [Model]
+        - Npc_a4686b38-eb91-4586-affa-99cbdebb1350_3_30 [Model]
+        - Npc_a4686b38-eb91-4586-affa-99cbdebb1350_3_31 [Model]
+        - Npc_a4686b38-eb91-4586-affa-99cbdebb1350_3_32 [Model]
+        - Npc_a4686b38-eb91-4586-affa-99cbdebb1350_3_33 [Model]
+    - Base_06 [Model]
+      - Decor [Folder]
+      - Floors [Folder]
+      - Plots [Folder]
+        - Plot_04_03 [Folder]
+        - Plot_02_05 [Folder]
+        - Plot_06_05 [Folder]
+        - Plot_04_01 [Folder]
+        - Plot_04_00 [Folder]
+        - Plot_05_05 [Folder]
+        - Plot_01_04 [Folder]
+        - Plot_07_01 [Folder]
+        - Plot_07_03 [Folder]
+        - Plot_06_04 [Folder]
+        - Plot_01_01 [Folder]
+        - Plot_01_00 [Folder]
+        - Plot_03_05 [Folder]
+        - Plot_06_01 [Folder]
+        - Plot_00_04 [Folder]
+        - Plot_02_00 [Folder]
+        - Plot_06_00 [Folder]
+        - Plot_07_00 [Folder]
+        - Plot_03_03 [Folder]
+        - Plot_01_05 [Folder]
+        - Plot_04_04 [Folder]
+        - Plot_02_02 [Folder]
+        - Plot_04_06 [Folder]
+        - Plot_05_02 [Folder]
+        - Plot_04_02 [Folder]
+        - Plot_02_03 [Folder]
+        - Plot_04_05 [Folder]
+        - Plot_00_02 [Folder]
+        - Plot_02_06 [Folder]
+        - Plot_03_04 [Folder]
+        - Plot_07_04 [Folder]
+        - Plot_00_01 [Folder]
+        - Plot_05_01 [Folder]
+        - Plot_07_05 [Folder]
+        - Plot_07_02 [Folder]
+        - Plot_01_06 [Folder]
+        - Plot_01_03 [Folder]
+        - Plot_06_02 [Folder]
+        - Plot_01_02 [Folder]
+        - Plot_03_02 [Folder]
+        - Plot_07_06 [Folder]
+        - Plot_05_00 [Folder]
+        - Plot_03_00 [Folder]
+        - Plot_05_04 [Folder]
+        - Plot_06_06 [Folder]
+        - Plot_05_06 [Folder]
+        - Plot_00_06 [Folder]
+        - Plot_03_01 [Folder]
+        - Plot_02_04 [Folder]
+        - Plot_05_03 [Folder]
+        - Plot_00_03 [Folder]
+        - Plot_00_05 [Folder]
+        - Plot_00_00 [Folder]
+        - Plot_03_06 [Folder]
+        - Plot_02_01 [Folder]
+        - Plot_06_03 [Folder]
+      - PersistentTeleportPoint [Model]
+      - TabletBaseManager [Model]
+      - Model [Model]
+      - Tablet [Model]
+      - CaptainCroakStand [Model]
+        - Stand_Captain_Croak [Model]
+        - MonsterDisplay [Model]
+        - Tablet_Captain_Croak [Model]
+    - Base_01 [Model]
+      - Floors [Folder]
+      - Devices [Folder]
+      - Decor [Folder]
+      - Plots [Folder]
+        - Plot_06_06 [Folder]
+        - Plot_01_03 [Folder]
+        - Plot_02_05 [Folder]
+        - Plot_02_01 [Folder]
+        - Plot_05_00 [Folder]
+        - Plot_01_06 [Folder]
+        - Plot_01_02 [Folder]
+        - Plot_07_00 [Folder]
+        - Plot_05_05 [Folder]
+        - Plot_00_00 [Folder]
+        - Plot_04_04 [Folder]
+        - Plot_01_05 [Folder]
+        - Plot_02_02 [Folder]
+        - Plot_03_05 [Folder]
+        - Plot_00_02 [Folder]
+        - Plot_01_04 [Folder]
+        - Plot_07_06 [Folder]
+        - Plot_00_01 [Folder]
+        - Plot_00_03 [Folder]
+        - Plot_04_01 [Folder]
+        - Plot_07_05 [Folder]
+        - Plot_07_03 [Folder]
+        - Plot_02_03 [Folder]
+        - Plot_04_02 [Folder]
+        - Plot_03_00 [Folder]
+        - Plot_06_04 [Folder]
+        - Plot_04_00 [Folder]
+        - Plot_00_04 [Folder]
+        - Plot_07_01 [Folder]
+        - Plot_06_05 [Folder]
+        - Plot_06_00 [Folder]
+        - Plot_05_06 [Folder]
+        - Plot_01_01 [Folder]
+        - Plot_06_02 [Folder]
+        - Plot_02_06 [Folder]
+        - Plot_04_05 [Folder]
+        - Plot_03_01 [Folder]
+        - Plot_01_00 [Folder]
+        - Plot_00_05 [Folder]
+        - Plot_03_06 [Folder]
+        - Plot_05_04 [Folder]
+        - Plot_05_03 [Folder]
+        - Plot_07_02 [Folder]
+        - Plot_03_04 [Folder]
+        - Plot_05_02 [Folder]
+        - Plot_02_00 [Folder]
+        - Plot_02_04 [Folder]
+        - Plot_00_06 [Folder]
+        - Plot_06_03 [Folder]
+        - Plot_03_02 [Folder]
+        - Plot_04_06 [Folder]
+        - Plot_03_03 [Folder]
+        - Plot_05_01 [Folder]
+        - Plot_07_04 [Folder]
+        - Plot_04_03 [Folder]
+        - Plot_06_01 [Folder]
+      - PersistentTeleportPoint [Model]
+      - CaptainCroakStand [Model]
+        - Stand_Captain_Croak [Model]
+        - MonsterDisplay [Model]
+        - Tablet_Captain_Croak [Model]
+      - Model [Model]
+        - Model [Model]
+        - Model [Model]
+        - Model [Model]
+        - Model [Model]
+        - Model [Model]
+        - Model [Model]
+        - Model [Model]
+        - Model [Model]
+        - Model [Model]
+        - Model [Model]
+      - TabletBaseManager [Model]
+      - Tablet [Model]
+      - Builds [Folder]
+        - Plot_03_00 [Folder]
+      - Npcs [Folder]
+        - Npc_a4686b38-eb91-4586-affa-99cbdebb1350_1_20 [Model]
+    - Base_04 [Model]
+      - Decor [Folder]
+      - Plots [Folder]
+        - Plot_06_06 [Folder]
+        - Plot_01_01 [Folder]
+        - Plot_07_05 [Folder]
+        - Plot_05_02 [Folder]
+        - Plot_03_00 [Folder]
+        - Plot_04_06 [Folder]
+        - Plot_07_06 [Folder]
+        - Plot_01_02 [Folder]
+        - Plot_03_01 [Folder]
+        - Plot_06_01 [Folder]
+        - Plot_07_03 [Folder]
+        - Plot_02_00 [Folder]
+        - Plot_01_04 [Folder]
+        - Plot_03_02 [Folder]
+        - Plot_04_05 [Folder]
+        - Plot_03_06 [Folder]
+        - Plot_05_06 [Folder]
+        - Plot_00_05 [Folder]
+        - Plot_02_01 [Folder]
+        - Plot_06_00 [Folder]
+        - Plot_00_00 [Folder]
+        - Plot_07_02 [Folder]
+        - Plot_07_00 [Folder]
+        - Plot_01_06 [Folder]
+        - Plot_03_03 [Folder]
+        - Plot_06_04 [Folder]
+        - Plot_03_05 [Folder]
+        - Plot_02_04 [Folder]
+        - Plot_05_00 [Folder]
+        - Plot_04_01 [Folder]
+        - Plot_05_01 [Folder]
+        - Plot_00_02 [Folder]
+        - Plot_01_03 [Folder]
+        - Plot_01_00 [Folder]
+        - Plot_05_03 [Folder]
+        - Plot_04_02 [Folder]
+        - Plot_00_04 [Folder]
+        - Plot_00_01 [Folder]
+        - Plot_07_04 [Folder]
+        - Plot_02_03 [Folder]
+        - Plot_07_01 [Folder]
+        - Plot_02_05 [Folder]
+        - Plot_06_03 [Folder]
+        - Plot_06_05 [Folder]
+        - Plot_04_04 [Folder]
+        - Plot_04_00 [Folder]
+        - Plot_03_04 [Folder]
+        - Plot_06_02 [Folder]
+        - Plot_04_03 [Folder]
+        - Plot_01_05 [Folder]
+        - Plot_00_06 [Folder]
+        - Plot_00_03 [Folder]
+        - Plot_02_06 [Folder]
+        - Plot_05_05 [Folder]
+        - Plot_02_02 [Folder]
+        - Plot_05_04 [Folder]
+      - Floors [Folder]
+      - PersistentTeleportPoint [Model]
+      - CaptainCroakStand [Model]
+        - Stand_Captain_Croak [Model]
+        - Tablet_Captain_Croak [Model]
+        - MonsterDisplay [Model]
+      - TabletBaseManager [Model]
+      - Devices [Folder]
+      - Model [Model]
+      - Tablet [Model]
+      - Builds [Folder]
+        - Plot_03_00 [Folder]
+      - Npcs [Folder]
+        - Npc_a4686b38-eb91-4586-affa-99cbdebb1350_4_26 [Model]
+    - Base_02 [Model]
+      - Plots [Folder]
+        - Plot_01_00 [Folder]
+        - Plot_07_01 [Folder]
+        - Plot_06_01 [Folder]
+        - Plot_05_03 [Folder]
+        - Plot_03_01 [Folder]
+        - Plot_04_05 [Folder]
+        - Plot_03_03 [Folder]
+        - Plot_05_00 [Folder]
+        - Plot_02_01 [Folder]
+        - Plot_01_01 [Folder]
+        - Plot_05_01 [Folder]
+        - Plot_05_04 [Folder]
+        - Plot_06_03 [Folder]
+        - Plot_02_05 [Folder]
+        - Plot_01_06 [Folder]
+        - Plot_02_02 [Folder]
+        - Plot_03_04 [Folder]
+        - Plot_03_00 [Folder]
+        - Plot_07_00 [Folder]
+        - Plot_05_02 [Folder]
+        - Plot_00_01 [Folder]
+        - Plot_01_02 [Folder]
+        - Plot_03_02 [Folder]
+        - Plot_03_05 [Folder]
+        - Plot_04_00 [Folder]
+        - Plot_07_02 [Folder]
+        - Plot_03_06 [Folder]
+        - Plot_02_04 [Folder]
+        - Plot_00_00 [Folder]
+        - Plot_07_03 [Folder]
+        - Plot_05_06 [Folder]
+        - Plot_06_06 [Folder]
+        - Plot_02_00 [Folder]
+        - Plot_02_06 [Folder]
+        - Plot_05_05 [Folder]
+        - Plot_07_05 [Folder]
+        - Plot_06_05 [Folder]
+        - Plot_00_02 [Folder]
+        - Plot_01_04 [Folder]
+        - Plot_07_04 [Folder]
+        - Plot_01_05 [Folder]
+        - Plot_06_02 [Folder]
+        - Plot_04_03 [Folder]
+        - Plot_01_03 [Folder]
+        - Plot_04_06 [Folder]
+        - Plot_04_02 [Folder]
+        - Plot_04_01 [Folder]
+        - Plot_00_03 [Folder]
+        - Plot_02_03 [Folder]
+        - Plot_06_00 [Folder]
+        - Plot_00_06 [Folder]
+        - Plot_00_05 [Folder]
+        - Plot_06_04 [Folder]
+        - Plot_00_04 [Folder]
+        - Plot_07_06 [Folder]
+        - Plot_04_04 [Folder]
+      - Floors [Folder]
+      - Decor [Folder]
+      - PersistentTeleportPoint [Model]
+      - Model [Model]
+      - TabletBaseManager [Model]
+      - TabletCounter [Model]
+      - Tablet [Model]
+      - LikeReward [Model]
+        - STAND2 [Model]
+        - Monster [Model]
+      - CaptainCroakStand [Model]
+        - Stand_Captain_Croak [Model]
+        - MonsterDisplay [Model]
+        - Tablet_Captain_Croak [Model]
+      - Builds [Folder]
+        - Plot_03_00 [Folder]
+      - Devices [Folder]
+      - Monsters [Folder]
+        - Monster_Base2_MonsterSpawn1 [Model]
+        - MonsterSpawn_Base2_MonsterSpawn1 [Model]
+      - Npcs [Folder]
+        - Npc_a4686b38-eb91-4586-affa-99cbdebb1350_2_1 [Model]
+        - Npc_a4686b38-eb91-4586-affa-99cbdebb1350_2_28 [Model]
+        - Npc_a4686b38-eb91-4586-affa-99cbdebb1350_2_27 [Model]
+  - Decor [Folder]
+    - Model [Model]
+    - Part [Part]
+    - Part [Part]
+    - Model [Model]
+    - Model [Model]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Model [Model]
+    - Model [Model]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+      - Model [Model]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Model [Model]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Model [Model]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Model [Model]
+    - Part [Part]
+    - Model [Model]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Model [Model]
+    - Part [Part]
+    - Model [Model]
+    - Model [Model]
+    - Model [Model]
+    - Part [Part]
+    - Model [Model]
+    - Part [Part]
+    - Model [Model]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Model [Model]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Model [Model]
+    - Part [Part]
+    - Model [Model]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Model [Model]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Model [Model]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Model [Model]
+    - Model [Model]
+    - Model [Model]
+    - Model [Model]
+    - Model [Model]
+    - Part [Part]
+    - Model [Model]
+    - Part [Part]
+    - Model [Model]
+    - Model [Model]
+    - Model [Model]
+    - Model [Model]
+    - Model [Model]
+    - Model [Model]
+    - Part [Part]
+    - Model [Model]
+    - Model [Model]
+    - Part [Part]
+    - Model [Model]
+    - Model [Model]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Model [Model]
+    - Model [Model]
+    - Trash Bag [Part]
+    - Trash Bag [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Model [Model]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Model [Model]
+    - Model [Model]
+    - Model [Model]
+    - Model [Model]
+    - Model [Model]
+    - Part [Part]
+    - Model [Model]
+    - Model [Model]
+    - Part [Part]
+    - Model [Model]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Model [Model]
+    - Model [Model]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Model [Model]
+    - Model [Model]
+    - Part [Part]
+    - Model [Model]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+  - SharedPremiumStands [Folder]
+    - BacteriaStand [Model]
+      - Signs [Folder]
+        - PerkBoard [Model]
+      - Podium [Folder]
+      - FX [Folder]
+      - Rotor [Model]
+      - ScanRing [Model]
+      - MonsterDisplay [Model]
+        - VipFX [Folder]
+    - BacteriaStand [Model]
+      - FX [Folder]
+      - Podium [Folder]
+      - Signs [Folder]
+        - PerkBoard [Model]
+      - Rotor [Model]
+      - ScanRing [Model]
+      - MonsterDisplay [Model]
+        - VipFX [Folder]
+    - BacteriaStand [Model]
+      - ScanRing [Model]
+      - MonsterDisplay [Model]
+        - VipFX [Folder]
+      - Podium [Folder]
+      - Signs [Folder]
+        - PerkBoard [Model]
+      - FX [Folder]
+      - Rotor [Model]
+  - conveyor [Model]
+    - conveyor [Model]
+    - conveyor [Model]
+    - conveyor [Model]
+    - conveyor [Model]
+    - conveyor [Model]
+    - conveyor [Model]
+  - UPGRADES_STORE [Model]
+    - Part [Part]
+    - Part [Part]
+    - NEON [Model]
+    - Part [Part]
+    - numb1 [Part]
+    - Cube.020 [MeshPart]
+    - Cube.025 [MeshPart]
+    - Part [Part]
+    - Cube.017 [MeshPart]
+    - Cube.028 [MeshPart]
+    - Cube.006 [MeshPart]
+    - Cube.001 [MeshPart]
+    - Cube.016 [MeshPart]
+    - Cube.021 [MeshPart]
+    - Cube.018 [MeshPart]
+    - Cube.019 [MeshPart]
+    - Cube.013 [MeshPart]
+    - Part [Part]
+    - Cube.012 [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Cube.024 [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Cube [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Circle.002 [MeshPart]
+    - Part [Part]
+    - Circle.001 [MeshPart]
+    - Cube.004 [MeshPart]
+    - Cube.014 [MeshPart]
+    - Cube.002 [MeshPart]
+    - Cube.003 [MeshPart]
+    - Circle.006 [MeshPart]
+    - Cube.005 [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Circle.005 [MeshPart]
+    - Part [Part]
+    - Model [Model]
+    - Circle.004 [MeshPart]
+    - Cube.023 [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Circle [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Cube.015 [MeshPart]
+    - Part [Part]
+    - Cube.022 [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Circle.003 [MeshPart]
+    - Part [Part]
+  - BOOSTS_STORE [Model]
+    - Cube.035 [MeshPart]
+    - Circle.010 [MeshPart]
+    - Cube.033 [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Cube.007 [MeshPart]
+    - Part [Part]
+    - Cube.034 [MeshPart]
+    - Circle.007 [MeshPart]
+    - Cube.027 [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Cube.028 [MeshPart]
+    - numb1 [Part]
+    - NEON [Model]
+    - 1 [Part]
+    - Part [Part]
+    - Cube.040 [MeshPart]
+    - Cube.038 [MeshPart]
+    - Part [Part]
+    - Cube.039 [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Cube.008 [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Cube.028 [MeshPart]
+    - Circle.013 [MeshPart]
+    - Cube.031 [MeshPart]
+    - Cube.010 [MeshPart]
+    - Part [Part]
+    - Cube.009 [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Cube.030 [MeshPart]
+    - Part [Part]
+    - Cube.026 [MeshPart]
+    - Cube.036 [MeshPart]
+    - Part [Part]
+    - Cube.011 [MeshPart]
+    - Part [Part]
+    - Circle.008 [MeshPart]
+    - Circle.009 [MeshPart]
+    - Part [Part]
+    - Cube.041 [MeshPart]
+    - Part [Part]
+    - Circle.011 [MeshPart]
+    - Circle.012 [MeshPart]
+    - Cube.037 [MeshPart]
+    - Part [Part]
+    - Cube.032 [MeshPart]
+    - Cube.029 [MeshPart]
+  - BLOCKS_STORE [Model]
+    - NEON [Model]
+    - numb1 [Part]
+    - Cube.049 [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Circle.019 [MeshPart]
+    - Cube.050 [MeshPart]
+    - Cube.046 [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Cube.052 [MeshPart]
+    - Part [Part]
+    - Circle.015 [MeshPart]
+    - Cube.056 [MeshPart]
+    - Part [Part]
+    - Cube.054 [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Circle.018 [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Cube.049 [MeshPart]
+    - Cube.057 [MeshPart]
+    - Cube.058 [MeshPart]
+    - Cube.051 [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Cube.047 [MeshPart]
+    - Cube.042 [MeshPart]
+    - Part [Part]
+    - BLOCK [Part]
+    - Cube.062 [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Part [Part]
+    - Cube.059 [MeshPart]
+    - Part [Part]
+    - Cube.060 [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Circle.020 [MeshPart]
+    - Cube.045 [MeshPart]
+    - Cube.053 [MeshPart]
+    - Part [Part]
+    - Part [Part]
+    - Cube.048 [MeshPart]
+    - Cube.061 [MeshPart]
+    - Cube.043 [MeshPart]
+    - Cube.044 [MeshPart]
+    - Part [Part]
+    - Part [Part]
+  - SpawnLocation [SpawnLocation]
+- Inventory Icon / Backpack [Decal]
+- Inventory Icon / Backpack [Decal]
+- Inventory Icon / Backpack [Decal]
+- Inventory Icon / Backpack [Decal]
+- NpcShop [Folder]
+  - BuilderSeller [Model]
+    - InitialPoses [Folder]
+      - Leg_L.002_Composited [CFrameValue] = -0.58626771, -0.962444127, -0.283098459, 0.0343206525, 2.98917294e-05, -0.999410868, 0.999410868, -3.0875206e-05, 0.0343206823, -2.98917294e-05, -1, -3.0875206e-05
+      - Hand_R.001_Initial [CFrameValue] = -1.85177271e-07, 0.924722493, 0, 1, -0, 0, 0, 0.996686876, 0.0813342109, -0, -0.0813342109, 0.996686876
+      - Leg_R.002_Initial [CFrameValue] = 0.563045382, -0.28309831, 0.962444186, 0.0343697071, 0, 0.999409199, 0, -1, 0, 0.999409199, 0, -0.0343697071
+      - Seller_building_Head_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Seller_building_Hands_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Seller_building_Body_part_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Seller_building_Sceleton_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Hand_L_Original [CFrameValue] = -0.669681191, 1.67541146, -2.19816343e-07, -3.92198563e-05, -0.214572996, -0.976707995, 4.25428152e-06, -0.976708055, 0.214572996, -1, 4.25428152e-06, 3.91602516e-05
+      - Hand_R_Composited [CFrameValue] = 0.680209756, 1.78464937, 2.3143366e-07, -3.92198563e-05, 0.214572996, 0.976707995, -4.25428152e-06, -0.976708055, 0.214572996, 1, 4.25428152e-06, 3.91602516e-05
+      - Palm_L_Original [CFrameValue] = -0.939866841, 0.0344771929, -0.406768352, -0.0589339733, 0.133241355, -0.989329815, -0.904622138, -0.426200032, -0.00351187587, -0.422120422, 0.894762635, 0.145650804
+      - Hand_R.002_Initial [CFrameValue] = 1.27866507, 0.923027813, -0.881470919, -0.214607954, 0, 0.976700306, 0, 1, 0, -0.976700306, 0, -0.214607954
+      - Seller_building_Body_part_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Seller_building_Head_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Hand_L.002_Composited [CFrameValue] = -1.32605243, 0.88147074, 0.923027933, -0.214528799, 1.46925449e-05, -0.97671771, -0.97671771, -1.82390213e-05, 0.214528799, -1.46925449e-05, 1, 1.82390213e-05
+      - Palm_R_Original [CFrameValue] = 0.991504073, 0.15786317, -0.412044764, -0.0334439278, -0.0148834586, 0.999329686, 0.907665193, -0.419000387, 0.0241359472, 0.418360323, 0.907864034, 0.0275222659
+      - Spine_Composited [CFrameValue] = 0.0105285691, 0.0256173685, 4.17359924e-09, 1, -0, 0, 0, 0.998347402, 0.0574667044, -0, -0.0574667044, 0.998347402
+      - Leg_L_Composited [CFrameValue] = -0.372080654, 0.0221383572, 1.81142241e-07, 5.20348549e-05, -0.0344208293, -0.99940747, -8.97794962e-07, -0.99940753, 0.0344208293, -1, -8.97794962e-07, -5.20944595e-05
+      - Palm_L_Composited [CFrameValue] = -0.939866841, 0.406768352, 0.03447726, -0.0589472055, 0.133213937, -0.989332736, 0.422167838, -0.894743443, -0.145631388, -0.90459913, -0.426249027, -0.00349605083
+      - Hand_L_Composited [CFrameValue] = -0.659152627, 1.78464961, 2.3143366e-07, -3.92198563e-05, -0.214572996, -0.976707995, 4.25428152e-06, -0.976708055, 0.214572996, -1, 4.25428152e-06, 3.91602516e-05
+      - Leg_L.001_Initial [CFrameValue] = 3.52748089e-08, 0.985164642, -2.98023224e-08, 0.947968841, -0.318333834, -0.00432431651, 0.318299502, 0.947419941, 0.0328760929, -0.0063686301, -0.0325419419, 0.999450088
+      - Seller_building_Eyes_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Spine_Original [CFrameValue] = 0.0105285691, 0, -0.0256173685, 1, 0, 0, 0, -0.0575019121, 0.998345435, 0, -0.998345435, -0.0575019121
+      - Seller_building_Body_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Seller_building_Head_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Foot_L_Initial [CFrameValue] = -0.367837489, 0.216880947, 1.61048627, -0.0116040707, -0.340763539, -0.940077424, -0.0189069808, -0.939898014, 0.340931833, -0.999753952, 0.0217302144, 0.00446379185
+      - Leg_L_Initial [CFrameValue] = -0.382609218, -0.0870997906, 8.54850342e-08, -5.20944595e-05, -0.0344208293, -0.99940747, 8.97794962e-07, -0.99940753, 0.0344208293, -1, 8.97794962e-07, 5.20348549e-05
+      - Hand_R.001_Original [CFrameValue] = -1.85177271e-07, 0.924722493, 0, 1, -0, 0, 0, 0.996686876, 0.0813342109, -0, -0.0813342109, 0.996686876
+      - Leg_R.002_Composited [CFrameValue] = 0.563045382, -0.962444127, -0.283098459, 0.0343206525, -2.98917294e-05, 0.999410868, -0.999410868, -3.0875206e-05, 0.0343206823, 2.98917294e-05, -1, -3.0875206e-05
+      - Leg_R.001_Initial [CFrameValue] = -1.64851883e-08, 0.985164702, -1.1920929e-07, 0.947968841, 0.318333834, 0.00432431651, -0.318299502, 0.947419941, 0.0328760929, 0.0063686301, -0.0325419419, 0.999450088
+      - Seller_building_Hands_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Spine_Initial [CFrameValue] = 0.0105285691, 0, -0.0256173685, 1, 0, 0, 0, -0.0575019121, 0.998345435, 0, -0.998345435, -0.0575019121
+      - Leg_L_Original [CFrameValue] = -0.382609218, -0.0870997906, 8.54850342e-08, -5.20944595e-05, -0.0344208293, -0.99940747, 8.97794962e-07, -0.99940753, 0.0344208293, -1, 8.97794962e-07, 5.20348549e-05
+      - Seller_building_Legs_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Leg_R.002_Original [CFrameValue] = 0.563045382, -0.28309831, 0.962444186, 0.0343697071, 0, 0.999409199, 0, -1, 0, 0.999409199, 0, -0.0343697071
+      - Hand_R_Original [CFrameValue] = 0.669681191, 1.67541122, 9.9512441e-08, -3.92198563e-05, 0.214572996, 0.976707995, -4.25428152e-06, -0.976708055, 0.214572996, 1, 4.25428152e-06, 3.91602516e-05
+      - Hand_R.001_Composited [CFrameValue] = 0.878653526, 0.88147068, 6.42612576e-08, 2.92658806e-05, 0.134467527, 0.9909181, 1.98185444e-06, -0.990918159, 0.134467527, 1.00000012, -1.98185444e-06, -2.94446945e-05
+      - Foot_R_Initial [CFrameValue] = 0.39276287, 0.21756731, 1.61048627, -0.0109357834, 0.306933641, 0.951668262, 0.0192867368, -0.951483488, 0.307095647, 0.99975431, 0.0217128545, 0.00448518991
+      - Leg_R.001_Original [CFrameValue] = -1.64851883e-08, 0.985164702, -1.1920929e-07, 0.947968841, 0.318333834, 0.00432431651, -0.318299502, 0.947419941, 0.0328760929, 0.0063686301, -0.0325419419, 0.999450088
+      - Hand_L_Initial [CFrameValue] = -0.669681191, 1.67541146, -2.19816343e-07, -3.92198563e-05, -0.214572996, -0.976707995, 4.25428152e-06, -0.976708055, 0.214572996, -1, 4.25428152e-06, 3.91602516e-05
+      - Palm_R_Composited [CFrameValue] = 0.991504073, 0.412044734, 0.157863244, -0.0334296227, -0.0149053931, 0.999330044, -0.418376625, -0.907856345, -0.0275365263, 0.907658339, -0.419016838, 0.0241129994
+      - Seller_building_Eyes_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Hand_R.002_Composited [CFrameValue] = 1.27866507, 0.88147074, 0.923027933, -0.214528799, -1.46925449e-05, 0.97671771, 0.97671771, -1.82390213e-05, 0.214528799, 1.46925449e-05, 1, 1.82390213e-05
+      - Leg_L.002_Initial [CFrameValue] = -0.58626771, -0.28309831, 0.962444186, 0.0343697071, 0, -0.999409199, 0, -1, -0, -0.999409199, 0, -0.0343697071
+      - Seller_building_Legs_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Foot_R_Composited [CFrameValue] = 0.39276287, -1.61048627, 0.217567042, -0.0109856129, 0.306972623, 0.951654971, -0.999754429, -0.0216913223, -0.00454390049, 0.0192477703, -0.95147115, 0.307135463
+      - Hand_R_Initial [CFrameValue] = 0.669681191, 1.67541122, 9.9512441e-08, -3.92198563e-05, 0.214572996, 0.976707995, -4.25428152e-06, -0.976708055, 0.214572996, 1, 4.25428152e-06, 3.91602516e-05
+      - Hand_L.001_Original [CFrameValue] = 1.88735385e-07, 0.924722791, -2.38418579e-07, 1, -0, 0, 0, 0.996686876, 0.0813342109, -0, -0.0813342109, 0.996686876
+      - Leg_R.001_Composited [CFrameValue] = 0.426990479, -0.962444484, 1.49011612e-08, -0.00451862812, 3.81469727e-06, 0.999989808, 0.318305463, -0.947987199, 0.00144194067, 0.947977483, 0.318308711, 0.00428235531
+      - Hand_R.002_Original [CFrameValue] = 1.27866507, 0.923027813, -0.881470919, -0.214607954, 0, 0.976700306, 0, 1, 0, -0.976700306, 0, -0.214607954
+      - Foot_R_Original [CFrameValue] = 0.39276287, 0.21756731, 1.61048627, -0.0109357834, 0.306933641, 0.951668262, 0.0192867368, -0.951483488, 0.307095647, 0.99975431, 0.0217128545, 0.00448518991
+      - Foot_L_Original [CFrameValue] = -0.367837489, 0.216880947, 1.61048627, -0.0116040707, -0.340763539, -0.940077424, -0.0189069808, -0.939898014, 0.340931833, -0.999753952, 0.0217302144, 0.00446379185
+      - Leg_R_Initial [CFrameValue] = 0.382609189, -0.0870997906, 2.67927248e-07, 5.20348549e-05, 0.0344208293, 0.99940747, 8.97794962e-07, -0.99940753, 0.0344208293, 1, -8.97794962e-07, -5.20944595e-05
+      - Hand_L.001_Composited [CFrameValue] = -0.857596338, 0.88147068, 6.23986125e-08, 2.92658806e-05, -0.134467527, -0.9909181, -1.98185444e-06, -0.990918159, 0.134467527, -1.00000012, -1.98185444e-06, -2.94446945e-05
+      - Head_Composited [CFrameValue] = 0.0105285682, 1.76096559, 2.98023224e-07, 1, 0, 0, 0, 1, 0, 0, 0, 1
+      - Leg_L.001_Composited [CFrameValue] = -0.40593341, -0.962444425, -7.4505806e-09, -0.00451862812, -3.81469727e-06, -0.999989808, -0.318305463, -0.947987199, 0.00144194067, -0.947977483, 0.318308711, 0.00428235531
+      - Seller_building_Hat_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Seller_building_Legs_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Seller_building_Body_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Palm_R_Initial [CFrameValue] = 0.991504073, 0.15786317, -0.412044764, -0.0334439278, -0.0148834586, 0.999329686, 0.907665193, -0.419000387, 0.0241359472, 0.418360323, 0.907864034, 0.0275222659
+      - Head_Original [CFrameValue] = 3.7252903e-09, 1.65172744, 1.02962119e-08, 1, 0, 0, 0, 1, 0, 0, 0, 1
+      - Foot_L_Composited [CFrameValue] = -0.367837489, -1.61048627, 0.216880679, -0.0116715431, -0.340677321, -0.940107882, 0.999752939, -0.0217632055, -0.00452542305, -0.0189180374, -0.939928412, 0.340847135
+      - Seller_building_Body_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Leg_R_Original [CFrameValue] = 0.382609189, -0.0870997906, 2.67927248e-07, 5.20348549e-05, 0.0344208293, 0.99940747, 8.97794962e-07, -0.99940753, 0.0344208293, 1, -8.97794962e-07, -5.20944595e-05
+      - Seller_building_Eyes_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Hand_L.002_Initial [CFrameValue] = -1.32605243, 0.923027813, -0.881470919, -0.214607954, 0, -0.976700306, 0, 1, 0, 0.976700306, 0, -0.214607954
+      - Seller_building_Hat_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Hand_L.001_Initial [CFrameValue] = 1.88735385e-07, 0.924722791, -2.38418579e-07, 1, -0, 0, 0, 0.996686876, 0.0813342109, -0, -0.0813342109, 0.996686876
+      - Seller_building_Sceleton_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Head_Initial [CFrameValue] = 3.7252903e-09, 1.65172744, 1.02962119e-08, 1, 0, 0, 0, 1, 0, 0, 0, 1
+      - Leg_L.001_Original [CFrameValue] = 3.52748089e-08, 0.985164642, -2.98023224e-08, 0.947968841, -0.318333834, -0.00432431651, 0.318299502, 0.947419941, 0.0328760929, -0.0063686301, -0.0325419419, 0.999450088
+      - Palm_L_Initial [CFrameValue] = -0.939866841, 0.0344771929, -0.406768352, -0.0589339733, 0.133241355, -0.989329815, -0.904622138, -0.426200032, -0.00351187587, -0.422120422, 0.894762635, 0.145650804
+      - Leg_R_Composited [CFrameValue] = 0.393137753, 0.0221383572, 1.81142241e-07, 5.20348549e-05, 0.0344208293, 0.99940747, 8.97794962e-07, -0.99940753, 0.0344208293, 1, -8.97794962e-07, -5.20944595e-05
+      - Seller_building_Body_part_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Hand_L.002_Original [CFrameValue] = -1.32605243, 0.923027813, -0.881470919, -0.214607954, 0, -0.976700306, 0, 1, 0, 0.976700306, 0, -0.214607954
+      - Seller_building_Hands_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Seller_building_Hat_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Seller_building_Sceleton_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Leg_L.002_Original [CFrameValue] = -0.58626771, -0.28309831, 0.962444186, 0.0343697071, 0, -0.999409199, 0, -1, -0, -0.999409199, 0, -0.0343697071
+    - Seller_building_Hands [MeshPart]
+    - AnimationController [AnimationController]
+    - RootPart [Part]
+    - Seller_building_Hat [MeshPart]
+    - Seller_building_Body_part [MeshPart]
+    - Seller_building_Body [MeshPart]
+    - Seller_building_Eyes [MeshPart]
+    - Seller_building_Legs [MeshPart]
+    - Seller_building_Head [MeshPart]
+  - BuilderBuyer [Model]
+    - Buyer_building_Top [MeshPart]
+    - InitialPoses [Folder]
+      - Buyer_building_Head_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Leg_L_Initial [CFrameValue] = -0.43525207, 0.189275146, 1.75916767e-07, 5.20348549e-05, -0.0344208293, -0.99940747, -8.97794962e-07, -0.99940753, 0.0344208293, -1, -8.97794962e-07, -5.20944595e-05
+      - Buyer_building_Top_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Foot_R_Composited [CFrameValue] = 0.329368919, -1.61048627, 0.353398502, -0.0115206242, 0.330476612, 0.943743825, -0.999752641, -0.0217607021, -0.00458422303, 0.0190215409, -0.943563223, 0.330645561
+      - Foot_L_Initial [CFrameValue] = -0.556111336, 0.0432984531, 1.61048627, 0.00283551216, 0.33041361, -0.94383204, -0.0219915807, -0.943587065, -0.330393881, -0.99975419, 0.0216931999, 0.00459069014
+      - Buyer_building_Head_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Leg_L_Original [CFrameValue] = -0.43525207, 0.189275146, 1.75916767e-07, 5.20348549e-05, -0.0344208293, -0.99940747, -8.97794962e-07, -0.99940753, 0.0344208293, -1, -8.97794962e-07, -5.20944595e-05
+      - Buyer_building_Top_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Palm_R_Composited [CFrameValue] = 0.886748433, 0.354008824, 0.4533934, -0.354380608, -0.142941847, 0.924111545, -0.19269751, -0.955873489, -0.22175093, 0.915031254, -0.256658196, 0.311198473
+      - Foot_R_Original [CFrameValue] = 0.329368919, 0.35339877, 1.61048627, -0.011425972, 0.330437005, 0.943758905, 0.0190448612, -0.943577528, 0.330604047, 0.999753416, 0.021751225, 0.00448811054
+      - Buyer_building_Neck_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Leg_L.001_Original [CFrameValue] = 1.12156471e-08, 0.985164404, -5.96046448e-08, 0.947968841, -0.318333834, -0.00432431651, 0.318299502, 0.947419941, 0.0328760929, -0.0063686301, -0.0325419419, 0.999450088
+      - Foot_R_Initial [CFrameValue] = 0.329368919, 0.35339877, 1.61048627, -0.011425972, 0.330437005, 0.943758905, 0.0190448612, -0.943577528, 0.330604047, 0.999753416, 0.021751225, 0.00448811054
+      - Foot_L_Composited [CFrameValue] = -0.556111336, -1.61048627, 0.0432981923, 0.00285959244, 0.330429971, -0.943826199, 0.999753654, -0.0217176676, -0.00457417965, -0.0220091045, -0.943580627, -0.330410719
+      - Buyer_building_Neck_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Leg_L.001_Composited [CFrameValue] = -0.469104797, -0.962444186, 1.49011612e-08, -0.00451862812, -3.81469727e-06, -0.999989808, -0.318305463, -0.947987199, 0.00144194067, -0.947977483, 0.318308711, 0.00428235531
+      - Leg_L.002_Composited [CFrameValue] = -0.308648586, -0.962444067, -0.663322687, 0.032376647, 0.330488205, -0.943254709, 0.999410987, 3.85046005e-05, 0.0343177617, 0.01137802, -0.943810105, -0.330292344
+      - Foot_L_Original [CFrameValue] = -0.556111336, 0.0432984531, 1.61048627, 0.00283551216, 0.33041361, -0.94383204, -0.0219915807, -0.943587065, -0.330393881, -0.99975419, 0.0216931999, 0.00459069014
+      - Hand_R_Composited [CFrameValue] = 0.702582777, 1.81097078, 2.32830644e-07, -3.83853912e-05, 0.296081007, 0.955162883, -5.81145287e-06, -0.955162764, 0.296081007, 1, 5.81145287e-06, 3.84449959e-05
+      - Buyer_building_Hands_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Hand_R.002_Composited [CFrameValue] = 0.815737844, 0.924146652, 0.655287862, -0.284945726, -0.270570129, 0.91956389, 0.955192447, -2.2649765e-06, 0.295985341, -0.0800826848, 0.962700248, 0.25844717
+      - Palm_L_Original [CFrameValue] = -0.754582345, -1.30152476, -0.83766818, -0.788770556, 0.572268963, -0.224387914, -0.554732442, -0.819961786, -0.141193151, -0.26478985, 0.0131062642, 0.964217067
+      - Spine_Original [CFrameValue] = -0.0414406359, -0.00704657286, 0.240566462, 0.943792105, 3.72231007e-05, -0.330539614, 0.330068141, 0.0532851815, 0.942452073, 0.0176479518, -0.998579383, 0.0502778292
+      - Leg_L.001_Initial [CFrameValue] = 1.12156471e-08, 0.985164404, -5.96046448e-08, 0.947968841, -0.318333834, -0.00432431651, 0.318299502, 0.947419941, 0.0328760929, -0.0063686301, -0.0325419419, 0.999450088
+      - Buyer_building_Hands_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Hand_R.002_Original [CFrameValue] = 0.815737844, 0.655287683, -0.924146771, -0.284992576, -0.270556748, 0.91955328, -0.0801032856, 0.962704062, 0.258426785, -0.955176711, -9.521842e-06, -0.296036005
+      - Palm_L_Initial [CFrameValue] = -0.754582345, -1.30152476, -0.83766818, -0.788770556, 0.572268963, -0.224387914, -0.554732442, -0.819961786, -0.141193151, -0.26478985, 0.0131062642, 0.964217067
+      - Spine_Initial [CFrameValue] = -0.0414406359, -0.00704657286, 0.240566462, 0.943792105, 3.72231007e-05, -0.330539614, 0.330068141, 0.0532851815, 0.942452073, 0.0176479518, -0.998579383, 0.0502778292
+      - Hand_R_Initial [CFrameValue] = 0.702582777, 1.97810757, -6.33669686e-08, -3.83853912e-05, 0.296081007, 0.955162883, -5.81145287e-06, -0.955162764, 0.296081007, 1, 5.81145287e-06, 3.84449959e-05
+      - Buyer_building_Legs_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Hand_R.002_Initial [CFrameValue] = 0.815737844, 0.655287683, -0.924146771, -0.284992576, -0.270556748, 0.91955328, -0.0801032856, 0.962704062, 0.258426785, -0.955176711, -9.521842e-06, -0.296036005
+      - Leg_R.001_Initial [CFrameValue] = -9.35300193e-09, 0.985164404, -5.96046448e-08, 0.947968841, 0.318333834, 0.00432431651, -0.318299502, 0.947419941, 0.0328760929, 0.0063686301, -0.0325419419, 0.999450088
+      - Palm_R_Original [CFrameValue] = 0.886748433, 0.45339334, -0.354008883, -0.35442543, -0.142933488, 0.924095511, 0.915024877, -0.256611466, 0.311255395, 0.192644715, 0.955887258, 0.221737385
+      - Hand_R_Original [CFrameValue] = 0.702582777, 1.97810757, -6.33669686e-08, -3.83853912e-05, 0.296081007, 0.955162883, -5.81145287e-06, -0.955162764, 0.296081007, 1, 5.81145287e-06, 3.84449959e-05
+      - Buyer_building_Legs_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Buyer_building_Top_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Palm_L_Composited [CFrameValue] = -0.754582345, 0.837668419, -1.30152464, -0.788766265, 0.572265744, -0.224409819, 0.264789313, -0.0131456852, -0.964216769, -0.554738224, -0.819962919, -0.141160965
+      - Palm_R_Initial [CFrameValue] = 0.886748433, 0.45339334, -0.354008883, -0.35442543, -0.142933488, 0.924095511, 0.915024877, -0.256611466, 0.311255395, 0.192644715, 0.955887258, 0.221737385
+      - Buyer_building_Sceleton_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Hand_R.001_Original [CFrameValue] = -1.88228796e-07, 0.959336877, 1.1920929e-07, 1, -0, 0, 0, 0.977818429, 0.209454447, -0, -0.209454447, 0.977818429
+      - Buyer_building_Eyes_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Leg_R.002_Initial [CFrameValue] = 0.576831698, -0.353222251, 0.962444186, 0.0324631333, 0.330530047, 0.943236947, 0.0113393217, -0.943795443, 0.330335498, 0.999408603, -2.80737877e-05, -0.0343865156
+      - Hand_L_Composited [CFrameValue] = -0.702582777, 1.81097078, 2.32830644e-07, -3.83853912e-05, -0.296081007, -0.955162883, 5.81145287e-06, -0.955162764, 0.296081007, -1, 5.81145287e-06, 3.84449959e-05
+      - Buyer_building_Sceleton_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Hand_R.001_Composited [CFrameValue] = 0.986571312, 0.894631565, 5.40167093e-08, 4.93526459e-05, 0.0893933922, 0.995996416, 2.21654773e-06, -0.995996475, 0.0893933922, 1, -2.21654773e-06, -4.94718552e-05
+      - Buyer_building_Body_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Head_Initial [CFrameValue] = -2.3612449e-16, 1.92810249, 9.97247085e-09, 1, 0, 0, 0, 1, 0, 0, 0, 1
+      - Hand_L.002_Composited [CFrameValue] = -1.08381927, 0.924146771, 0.121457502, -0.284945726, -0.270570129, -0.91956389, -0.955192447, 2.2649765e-06, 0.295985341, -0.0800826848, 0.962700248, -0.25844717
+      - Head_Original [CFrameValue] = -2.3612449e-16, 1.92810249, 9.97247085e-09, 1, 0, 0, 0, 1, 0, 0, 0, 1
+      - Leg_R_Composited [CFrameValue] = 0.43525207, 0.0221383572, 1.78813934e-07, 5.20348549e-05, 0.0344208293, 0.99940747, 8.97794962e-07, -0.99940753, 0.0344208293, 1, -8.97794962e-07, -5.20944595e-05
+      - Buyer_building_Head_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Hand_L.002_Original [CFrameValue] = -1.08381927, 0.121457353, -0.924146771, -0.284992576, -0.270556748, -0.91955328, -0.0801032856, 0.962704062, -0.258426785, 0.955176711, 9.521842e-06, -0.296036005
+      - Hand_L_Initial [CFrameValue] = -0.702582777, 1.97810757, -6.33669686e-08, -3.83853912e-05, -0.296081007, -0.955162883, 5.81145287e-06, -0.955162764, 0.296081007, -1, 5.81145287e-06, 3.84449959e-05
+      - Head_Composited [CFrameValue] = 0, 1.7609657, 2.98023224e-07, 1, 0, 0, 0, 1, 0, 0, 0, 1
+      - Hand_R.001_Initial [CFrameValue] = -1.88228796e-07, 0.959336877, 1.1920929e-07, 1, -0, 0, 0, 0.977818429, 0.209454447, -0, -0.209454447, 0.977818429
+      - Buyer_building_Hands_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Hand_L.002_Initial [CFrameValue] = -1.08381927, 0.121457353, -0.924146771, -0.284992576, -0.270556748, -0.91955328, -0.0801032856, 0.962704062, -0.258426785, 0.955176711, 9.521842e-06, -0.296036005
+      - Hand_L_Original [CFrameValue] = -0.702582777, 1.97810757, -6.33669686e-08, -3.83853912e-05, -0.296081007, -0.955162883, 5.81145287e-06, -0.955162764, 0.296081007, -1, 5.81145287e-06, 3.84449959e-05
+      - Leg_R_Initial [CFrameValue] = 0.43525207, 0.189275146, 1.74054122e-07, 5.20348549e-05, 0.0344208293, 0.99940747, 8.97794962e-07, -0.99940753, 0.0344208293, 1, -8.97794962e-07, -5.20944595e-05
+      - Buyer_building_Neck_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Hand_L.001_Original [CFrameValue] = 1.88228796e-07, 0.959336877, 1.1920929e-07, 1, -0, 0, 0, 0.977818429, 0.209454447, -0, -0.209454447, 0.977818429
+      - Leg_L.002_Original [CFrameValue] = -0.308648586, -0.663322508, 0.962444186, 0.0324631333, 0.330530047, -0.943236947, 0.0113393217, -0.943795443, -0.330335498, -0.999408603, 2.80737877e-05, -0.0343865156
+      - Buyer_building_Body_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Leg_R_Original [CFrameValue] = 0.43525207, 0.189275146, 1.74054122e-07, 5.20348549e-05, 0.0344208293, 0.99940747, 8.97794962e-07, -0.99940753, 0.0344208293, 1, -8.97794962e-07, -5.20944595e-05
+      - Buyer_building_Legs_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Hand_L.001_Composited [CFrameValue] = -0.986571312, 0.894631565, 5.40167093e-08, 4.93526459e-05, -0.0893933922, -0.995996416, -2.21654773e-06, -0.995996475, 0.0893933922, -1, -2.21654773e-06, -4.94718552e-05
+      - Leg_L.002_Initial [CFrameValue] = -0.308648586, -0.663322508, 0.962444186, 0.0324631333, 0.330530047, -0.943236947, 0.0113393217, -0.943795443, -0.330335498, -0.999408603, 2.80737877e-05, -0.0343865156
+      - Buyer_building_Body_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Leg_R.001_Original [CFrameValue] = -9.35300193e-09, 0.985164404, -5.96046448e-08, 0.947968841, 0.318333834, 0.00432431651, -0.318299502, 0.947419941, 0.0328760929, 0.0063686301, -0.0325419419, 0.999450088
+      - Spine_Composited [CFrameValue] = -0.0414406359, -0.240566462, -0.00704661198, 0.943784833, -3.37613747e-05, -0.330560386, -0.0175581947, 0.998583198, -0.0502324849, 0.330093741, 0.0532127023, 0.942447126
+      - Leg_L_Composited [CFrameValue] = -0.43525207, 0.0221383572, 1.80676579e-07, 5.20348549e-05, -0.0344208293, -0.99940747, -8.97794962e-07, -0.99940753, 0.0344208293, -1, -8.97794962e-07, -5.20944595e-05
+      - Leg_R.002_Composited [CFrameValue] = 0.576831698, -0.962444127, -0.3532224, 0.032376647, 0.330488205, 0.943254709, -0.999410987, -3.86238098e-05, 0.0343177617, 0.01137802, -0.943810105, 0.330292225
+      - Buyer_building_Eyes_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Leg_R.001_Composited [CFrameValue] = 0.469104797, -0.962444186, 1.49011612e-08, -0.00451862812, 3.81469727e-06, 0.999989808, 0.318305463, -0.947987199, 0.00144194067, 0.947977483, 0.318308711, 0.00428235531
+      - Buyer_building_Sceleton_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Hand_L.001_Initial [CFrameValue] = 1.88228796e-07, 0.959336877, 1.1920929e-07, 1, -0, 0, 0, 0.977818429, 0.209454447, -0, -0.209454447, 0.977818429
+      - Buyer_building_Eyes_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Leg_R.002_Original [CFrameValue] = 0.576831698, -0.353222251, 0.962444186, 0.0324631333, 0.330530047, 0.943236947, 0.0113393217, -0.943795443, 0.330335498, 0.999408603, -2.80737877e-05, -0.0343865156
+    - AnimationController [AnimationController]
+    - RootPart [Part]
+    - Buyer_building_Eyes [MeshPart]
+    - Buyer_building_Head [MeshPart]
+    - Buyer_building_Hands [MeshPart]
+    - Buyer_building_Neck [MeshPart]
+    - Buyer_building_Body [MeshPart]
+    - Buyer_building_Legs [MeshPart]
+  - MonsterSeller [Model]
+    - RootPart [Part]
+    - AnimationController [AnimationController]
+    - InitialPoses [Folder]
+      - Palm_R_Initial [CFrameValue] = 0.0122335553, -0.838102221, -1.12370312, 0.0807891488, -0.953259408, -0.291152269, -0.48765403, 0.216956377, -0.845649719, 0.869290948, 0.210300893, -0.447333097
+      - Seller_Monster_Top_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Head_Initial [CFrameValue] = 9.31322575e-10, 1.86010575, -1.99276435e-08, 1, 0, 0, 0, 1, 0, 0, 0, 1
+      - Hand_R.001_Original [CFrameValue] = -2.97873498e-07, 0.950804949, 2.38418579e-07, 1, -0, 0, 0, 0.964426219, 0.264352173, -0, -0.264352173, 0.964426219
+      - Foot_R_Composited [CFrameValue] = 0.424609601, -1.60500264, 0.209216982, -0.0111707449, 0.31520918, 0.94895649, -0.999753356, -0.0217413902, -0.00454702973, 0.0191983581, -0.948773146, 0.315374255
+      - Leg_L.002_Composited [CFrameValue] = -0.579877377, -0.956960499, -0.251365364, 0.0324860811, -0.323333949, -0.94572711, 0.999410152, -3.09944153e-05, 0.0343407094, -0.0111327469, -0.94628489, 0.323142231
+      - Spine_Initial [CFrameValue] = 0.0105285691, 0, 0.269132614, 1, 0, -0, 0, 0, 1, 0, -1, 0
+      - Hand_R.001_Initial [CFrameValue] = -2.97873498e-07, 0.950804949, 2.38418579e-07, 1, -0, 0, 0, 0.964426219, 0.264352173, -0, -0.264352173, 0.964426219
+      - Seller_Monster_Head_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Palm_R_Composited [CFrameValue] = 0.0122335553, 1.12370324, -0.838102043, 0.0807740688, -0.953267813, -0.291128695, -0.869289041, -0.210278392, 0.447347224, -0.487659812, 0.216940895, -0.845650315
+      - Leg_R.002_Initial [CFrameValue] = 0.577899039, -0.252132118, 0.956960559, 0.0326603055, 0.315303266, 0.94842875, 0.0108478069, -0.94899106, 0.315116584, 0.999407649, -3.44216824e-06, -0.0344147682
+      - Hand_L_Original [CFrameValue] = -0.883542895, 1.83992052, -2.40330593e-07, 6.0737133e-05, -0.312557638, -0.949898779, -9.73045826e-06, -0.94989872, 0.312557638, -0.99999994, -9.73045826e-06, -6.06775284e-05
+      - Hand_R_Initial [CFrameValue] = 0.862485766, 1.83992052, 1.75955037e-07, 6.0737133e-05, 0.312557638, 0.949898779, 9.73045826e-06, -0.94989872, 0.312557638, 0.99999994, -9.73045826e-06, -6.06775284e-05
+      - Seller_Monster_Hat_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Hand_L.001_Original [CFrameValue] = 3.24176085e-07, 0.950804949, 2.38418579e-07, 1, -0, 0, 0, 0.964426219, 0.264352173, -0, -0.264352173, 0.964426219
+      - Seller_Monster_Top_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Head_Original [CFrameValue] = 9.31322575e-10, 1.86010575, -1.99276435e-08, 1, 0, 0, 0, 1, 0, 0, 0, 1
+      - Hand_R.001_Composited [CFrameValue] = 1.17016387, 0.667608976, 6.37955964e-08, 2.21729279e-05, 0.0502801314, 0.998735189, 5.569309e-07, -0.998735189, 0.0502801314, 1, -5.569309e-07, -2.21729279e-05
+      - Hand_L.001_Initial [CFrameValue] = 3.24176085e-07, 0.950804949, 2.38418579e-07, 1, -0, 0, 0, 0.964426219, 0.264352173, -0, -0.264352173, 0.964426219
+      - Seller_Monster_Head_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Seller_Monster_Body_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Seller_Monster_Top_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Palm_R_Original [CFrameValue] = 0.0122335553, -0.838102221, -1.12370312, 0.0807891488, -0.953259408, -0.291152269, -0.48765403, 0.216956377, -0.845649719, 0.869290948, 0.210300893, -0.447333097
+      - Leg_R.002_Original [CFrameValue] = 0.577899039, -0.252132118, 0.956960559, 0.0326603055, 0.315303266, 0.94842875, 0.0108478069, -0.94899106, 0.315116584, 0.999407649, -3.44216824e-06, -0.0344147682
+      - Hand_L_Composited [CFrameValue] = -0.873014331, 1.57078791, 2.25380063e-07, 6.0737133e-05, -0.312557638, -0.949898779, -9.73045826e-06, -0.94989872, 0.312557638, -0.99999994, -9.73045826e-06, -6.06775284e-05
+      - Hand_L.002_Original [CFrameValue] = -1.15821767, -0.558238089, -0.675378144, -0.312506676, 0, -0.949915588, 0, 1, 0, 0.949915588, 0, -0.312506676
+      - Hand_L_Initial [CFrameValue] = -0.883542895, 1.83992052, -2.40330593e-07, 6.0737133e-05, -0.312557638, -0.949898779, -9.73045826e-06, -0.94989872, 0.312557638, -0.99999994, -9.73045826e-06, -6.06775284e-05
+      - Seller_Monster_Legs_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Seller_Monster_Body_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Hand_L.002_Composited [CFrameValue] = -1.15821767, 0.675378263, -0.55823797, -0.312555313, 1.87754631e-06, -0.949899554, -0.949899554, -2.62260437e-06, 0.312555194, -1.87754631e-06, 1, 2.56299973e-06
+      - Hand_L.001_Composited [CFrameValue] = -1.17016387, 0.667608976, 3.53902578e-08, 2.21729279e-05, -0.0502801314, -0.998735189, -5.569309e-07, -0.998735189, 0.0502801314, -1, -5.569309e-07, -2.21729279e-05
+      - Seller_Monster_Head_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Foot_R_Initial [CFrameValue] = 0.424609601, 0.20921725, 1.60500264, -0.0111006498, 0.315273464, 0.948936105, 0.0192255527, -0.948751926, 0.315437168, 0.999753714, 0.0217453241, 0.00447016954
+      - Hand_R.002_Initial [CFrameValue] = 1.82031584, -0.471179605, -0.594261467, -0.312506676, 0, 0.949915588, 0, 1, 0, -0.949915588, 0, -0.312506676
+      - Seller_Monster_Hands_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Seller_Monster_Body_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Seller_Monster_Sceleton_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Leg_L_Initial [CFrameValue] = -0.475831002, 0.296754539, 6.40513349e-08, -5.20944595e-05, -0.0344208293, -0.99940747, 8.97794962e-07, -0.99940753, 0.0344208293, -1, 8.97794962e-07, 5.20348549e-05
+      - Palm_L_Original [CFrameValue] = -0.091515407, -0.559020162, -0.810372055, 0.10707736, 0.965277433, 0.238272995, -0.0528459847, 0.244837523, -0.9681229, -0.992845297, 0.0910722613, 0.0772275925
+      - Foot_R_Original [CFrameValue] = 0.424609601, 0.20921725, 1.60500264, -0.0111006498, 0.315273464, 0.948936105, 0.0192255527, -0.948751926, 0.315437168, 0.999753714, 0.0217453241, 0.00447016954
+      - Seller_Monster_Eyes_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Seller_Monster_Legs_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Leg_L.001_Composited [CFrameValue] = -0.499155194, -0.95696044, -7.4505806e-09, -0.00451862812, -3.81469727e-06, -0.999989808, -0.318305463, -0.947987199, 0.00144194067, -0.947977483, 0.318308711, 0.00428235531
+      - Palm_L_Composited [CFrameValue] = -0.091515407, 0.810372174, -0.559020042, 0.107093632, 0.965282083, 0.238247111, 0.992841959, -0.0910823345, -0.0772607848, -0.0528783649, 0.244815826, -0.968126893
+      - Seller_Monster_Eyes_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Hand_R.002_Composited [CFrameValue] = 1.82031584, 0.594261527, -0.471179515, -0.312555313, -1.87754631e-06, 0.949899554, 0.949899554, -2.62260437e-06, 0.312555194, 1.87754631e-06, 1, 2.56299973e-06
+      - Leg_R.001_Original [CFrameValue] = -3.40341941e-08, 0.985164165, -5.96046448e-08, 0.947968841, 0.318333834, 0.00432431651, -0.318299502, 0.947419941, 0.0328760929, 0.0063686301, -0.0325419419, 0.999450088
+      - Seller_Monster_Sceleton_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Leg_L_Composited [CFrameValue] = -0.465302438, 0.0276219249, 1.81142241e-07, 5.20348549e-05, -0.0344208293, -0.99940747, -8.97794962e-07, -0.99940753, 0.0344208293, -1, -8.97794962e-07, -5.20944595e-05
+      - Leg_R_Original [CFrameValue] = 0.454773873, 0.296754539, 2.85924784e-07, 5.20348549e-05, 0.0344208293, 0.99940747, 8.97794962e-07, -0.99940753, 0.0344208293, 1, -8.97794962e-07, -5.20944595e-05
+      - Seller_Monster_Eyes_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Leg_R.001_Initial [CFrameValue] = -3.40341941e-08, 0.985164165, -5.96046448e-08, 0.947968841, 0.318333834, 0.00432431651, -0.318299502, 0.947419941, 0.0328760929, 0.0063686301, -0.0325419419, 0.999450088
+      - Hand_R.002_Original [CFrameValue] = 1.82031584, -0.471179605, -0.594261467, -0.312506676, 0, 0.949915588, 0, 1, 0, -0.949915588, 0, -0.312506676
+      - Seller_Monster_Legs_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Leg_L_Original [CFrameValue] = -0.475831002, 0.296754539, 6.40513349e-08, -5.20944595e-05, -0.0344208293, -0.99940747, 8.97794962e-07, -0.99940753, 0.0344208293, -1, 8.97794962e-07, 5.20348549e-05
+      - Leg_R_Composited [CFrameValue] = 0.465302438, 0.0276219249, 1.81142241e-07, 5.20348549e-05, 0.0344208293, 0.99940747, 8.97794962e-07, -0.99940753, 0.0344208293, 1, -8.97794962e-07, -5.20944595e-05
+      - Leg_R.002_Composited [CFrameValue] = 0.577899039, -0.956960499, -0.252132267, 0.0326368809, 0.315284014, 0.948436022, -0.999408484, -1.54972076e-06, 0.0343914032, 0.0108445287, -0.948997378, 0.315097451
+      - Foot_L_Original [CFrameValue] = -0.422706097, 0.208676204, 1.60500264, -0.0112832785, -0.323185027, -0.946268559, -0.0191001296, -0.946086526, 0.323350608, -0.999753952, 0.0217223018, 0.00450205803
+      - Seller_Monster_Hat_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Spine_Original [CFrameValue] = 0.0105285691, 0, 0.269132614, 1, 0, -0, 0, 0, 1, 0, -1, 0
+      - Hand_R_Composited [CFrameValue] = 0.873014331, 1.57078791, 2.25380063e-07, 6.0737133e-05, 0.312557638, 0.949898779, 9.73045826e-06, -0.94989872, 0.312557638, 0.99999994, -9.73045826e-06, -6.06775284e-05
+      - Leg_R.001_Composited [CFrameValue] = 0.499155164, -0.95696044, -7.4505806e-09, -0.00451862812, 3.81469727e-06, 0.999989808, 0.318305463, -0.947987199, 0.00144194067, 0.947977483, 0.318308711, 0.00428235531
+      - Hand_L.002_Initial [CFrameValue] = -1.15821767, -0.558238089, -0.675378144, -0.312506676, 0, -0.949915588, 0, 1, 0, 0.949915588, 0, -0.312506676
+      - Foot_L_Initial [CFrameValue] = -0.422706097, 0.208676204, 1.60500264, -0.0112832785, -0.323185027, -0.946268559, -0.0191001296, -0.946086526, 0.323350608, -0.999753952, 0.0217223018, 0.00450205803
+      - Seller_Monster_Hat_Composited [CFrameValue] = 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, 1, 0
+      - Seller_Monster_Sceleton_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Hand_R_Original [CFrameValue] = 0.862485766, 1.83992052, 1.75955037e-07, 6.0737133e-05, 0.312557638, 0.949898779, 9.73045826e-06, -0.94989872, 0.312557638, 0.99999994, -9.73045826e-06, -6.06775284e-05
+      - Leg_R_Initial [CFrameValue] = 0.454773873, 0.296754539, 2.85924784e-07, 5.20348549e-05, 0.0344208293, 0.99940747, 8.97794962e-07, -0.99940753, 0.0344208293, 1, -8.97794962e-07, -5.20944595e-05
+      - Seller_Monster_Hands_Initial [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Leg_L.002_Original [CFrameValue] = -0.579877377, -0.251365215, 0.956960559, 0.032576561, -0.323275864, -0.945743859, -0.0111025572, -0.946304798, 0.323085159, -0.999407589, -2.48253345e-05, -0.0344165564
+      - Palm_L_Initial [CFrameValue] = -0.091515407, -0.559020162, -0.810372055, 0.10707736, 0.965277433, 0.238272995, -0.0528459847, 0.244837523, -0.9681229, -0.992845297, 0.0910722613, 0.0772275925
+      - Head_Composited [CFrameValue] = 0.0105285691, 1.59097314, 2.38418579e-07, 1, 0, 0, 0, 1, 0, 0, 0, 1
+      - Leg_L.001_Original [CFrameValue] = 3.40370647e-08, 0.985164165, -2.98023224e-08, 0.947968841, -0.318333834, -0.00432431651, 0.318299502, 0.947419941, 0.0328760929, -0.0063686301, -0.0325419419, 0.999450088
+      - Seller_Monster_Hands_Original [CFrameValue] = 0, 0, 0, -1, 0, -0, 0, 0, -1, 0, -1, -0
+      - Leg_L.002_Initial [CFrameValue] = -0.579877377, -0.251365215, 0.956960559, 0.032576561, -0.323275864, -0.945743859, -0.0111025572, -0.946304798, 0.323085159, -0.999407589, -2.48253345e-05, -0.0344165564
+      - Foot_L_Composited [CFrameValue] = -0.422706097, -1.60500264, 0.208675936, -0.0113450289, -0.323254645, -0.94624424, 0.999752581, -0.021782279, -0.00454524159, -0.0191419423, -0.946061492, 0.323421538
+      - Spine_Composited [CFrameValue] = 0.0105285691, -0.269132614, -4.38472689e-08, 1, 0, 0, 0, 1, 0, 0, 0, 1
+      - Leg_L.001_Initial [CFrameValue] = 3.40370647e-08, 0.985164165, -2.98023224e-08, 0.947968841, -0.318333834, -0.00432431651, 0.318299502, 0.947419941, 0.0328760929, -0.0063686301, -0.0325419419, 0.999450088
+    - Seller_Monster_Head [MeshPart]
+    - Seller_Monster_Eyes [MeshPart]
+    - Seller_Monster_Hat [MeshPart]
+    - Seller_Monster_Top [MeshPart]
+    - Seller_Monster_Body [MeshPart]
+    - Seller_Monster_Legs [MeshPart]
+    - Seller_Monster_Hands [MeshPart]
+- NEW_BattlePass [Folder]
+  - ButtonsRight [Frame]
+    - PackSuggestion [ImageButton]
+    - UIListLayout [UIListLayout]
+    - BattlePass [ImageButton]
+    - MonsterSlots [ImageButton]
+  - HudFloors [Frame]
+    - UIAspectRatioConstraint [UIAspectRatioConstraint]
+    - Buldings [ImageButton]
+    - Content [Frame]
+  - MenuBattlePass [Frame]
+    - UIAspectRatioConstraint [UIAspectRatioConstraint]
+    - UIGradient [UIGradient]
+    - Close [ImageButton]
+    - Title [TextLabel]
+    - UIStroke2 [UIStroke]
+    - Background [CanvasGroup]
+    - Icon [ImageLabel]
+    - UICorner [UICorner]
+    - Tabs [Frame]
+    - Rewards [Frame]
+    - Level [Frame]
+    - Tasks [Frame]
+  - MenuBattlePassLevelInfo [Frame]
+    - UIAspectRatioConstraint [UIAspectRatioConstraint]
+    - UIGradient [UIGradient]
+    - Close [ImageButton]
+    - Title [TextLabel]
+    - UIStroke2 [UIStroke]
+    - Background [CanvasGroup]
+    - Icon [ImageLabel]
+    - UICorner [UICorner]
+    - Tabs [Frame]
+    - Shadow [Frame]
+    - Buttons [Frame]
+    - Content [Frame]
+  - MenuBattlePassOffer [Frame]
+    - UIAspectRatioConstraint [UIAspectRatioConstraint]
+    - UIGradient [UIGradient]
+    - Close [ImageButton]
+    - Title [TextLabel]
+    - UIStroke2 [UIStroke]
+    - Background [CanvasGroup]
+    - Icon [ImageLabel]
+    - UICorner [UICorner]
+    - Rewards [Frame]
+    - Monsters [Frame]
+    - Offers [Frame]
+    - Buttons [Frame]
+    - Info2 [TextLabel]
+  - MenuBattlePassLevelJump [Frame]
+    - UIAspectRatioConstraint [UIAspectRatioConstraint]
+    - UIGradient [UIGradient]
+    - Close [ImageButton]
+    - Title [TextLabel]
+    - UIStroke2 [UIStroke]
+    - Background [CanvasGroup]
+    - Icon [ImageLabel]
+    - UICorner [UICorner]
+    - Buttons [Frame]
+    - Free [Frame]
+    - Premium [Frame]
+    - Info [Frame]
+- PersistentTeleportPoints [Model]
+  - MonsterTeleport [Part]
+  - MonsterZone [Part]
+  - SellTeleport [Part]
+  - SellZone [Part]
+  - BuildingZone [Part]
+  - BuildingTeleport [Part]
+- __DevicePlacementOutlines [Folder]
+  - DevicePlacementHighlight [SurfaceGui]
+    - Fill [Frame]
+- MazeCaptureBursts [Folder]
+  - CaptureBurst [Part]
+    - Burst [ParticleEmitter]
+  - CaptureBurst [Part]
+    - Burst [ParticleEmitter]
+- __MonsterTargetOutlines [Folder]
+  - MonsterAttackHighlight [Highlight]
+  - MonsterAttackHitHighlight [Highlight]
+- NullexProjectileVisuals [Folder]
+- NullexPresentationFX [Folder]
+- Chapter2 [Model]
+  - Door [Model]
+    - Exit1 [Model]
+    - Model [Model]
+    - Exit Sign [Model]
+  - Trigger [Part]
+- NpcCaptureReward [Part]
+  - RewardText [BillboardGui]
+    - Amount [TextLabel]
+
+[4] REMOTES (ReplicatedStorage):
+RemoteEvent ReplicatedStorage.Packages._Index.leifstout_networker@0.3.1.networker._remotes.DataService.RemoteEvent
+RemoteFunction ReplicatedStorage.Packages._Index.leifstout_networker@0.3.1.networker._remotes.DataService.RemoteFunction
+RemoteFunction ReplicatedStorage.Remotes.AskForStoway
+RemoteEvent ReplicatedStorage.Remotes.NotificationService.NotificationSent
+RemoteEvent ReplicatedStorage.Remotes.NotificationService.NotificationReady
+RemoteFunction ReplicatedStorage.Remotes.EconomyService.GetCash
+RemoteEvent ReplicatedStorage.Remotes.EconomyService.CashSnapshot
+RemoteEvent ReplicatedStorage.Remotes.EconomyService.CashChanged
+RemoteFunction ReplicatedStorage.Remotes.EconomyService.GetOfflineCash
+RemoteFunction ReplicatedStorage.Remotes.EconomyService.ClaimOfflineCash
+RemoteEvent ReplicatedStorage.Remotes.EconomyService.OfflineCashUpdated
+RemoteFunction ReplicatedStorage.Remotes.FloorService.SelectFloor
+RemoteEvent ReplicatedStorage.Remotes.IntroCutscene.Finish
+RemoteFunction ReplicatedStorage.Remotes.InventoryService.GetInventorySnapshot
+RemoteEvent ReplicatedStorage.Remotes.InventoryService.InventoryUpdated
+RemoteFunction ReplicatedStorage.Remotes.InventoryService.GetLikeRewardState
+RemoteFunction ReplicatedStorage.Remotes.InventoryService.ClaimLikeReward
+RemoteFunction ReplicatedStorage.Remotes.ShopService.GetShopSnapshot
+RemoteFunction ReplicatedStorage.Remotes.ShopService.PurchaseBuild
+RemoteFunction ReplicatedStorage.Remotes.ShopService.PurchaseMonster
+RemoteEvent ReplicatedStorage.Remotes.ShopService.ShopUpdated
+RemoteFunction ReplicatedStorage.Remotes.ShopService.PurchaseDevice
+RemoteFunction ReplicatedStorage.Remotes.SellService.GetSellSnapshot
+RemoteFunction ReplicatedStorage.Remotes.SellService.SellBuild
+RemoteFunction ReplicatedStorage.Remotes.SellService.SellMonster
+RemoteFunction ReplicatedStorage.Remotes.SellService.SellDevice
+RemoteFunction ReplicatedStorage.Remotes.SellService.SellAll
+RemoteEvent ReplicatedStorage.Remotes.SellService.SellUpdated
+RemoteFunction ReplicatedStorage.Remotes.UpgradeService.GetUpgradeSnapshot
+RemoteFunction ReplicatedStorage.Remotes.UpgradeService.PurchaseUpgrade
+RemoteEvent ReplicatedStorage.Remotes.UpgradeService.UpgradeUpdated
+RemoteFunction ReplicatedStorage.Remotes.TutorialService.GetTutorialSnapshot
+RemoteEvent ReplicatedStorage.Remotes.TutorialService.SubmitTutorialClientAction
+RemoteEvent ReplicatedStorage.Remotes.TutorialService.TutorialUpdated
+RemoteEvent ReplicatedStorage.Remotes.TutorialService.WhatsNewShown
+RemoteEvent ReplicatedStorage.Remotes.TutorialService.TutorialSignal
+RemoteFunction ReplicatedStorage.Remotes.BuildService.PlaceBuild
+RemoteFunction ReplicatedStorage.Remotes.BuildService.RemoveBuild
+RemoteFunction ReplicatedStorage.Remotes.BuildService.UndoRemoveBuild
+RemoteEvent ReplicatedStorage.Remotes.BuildService.BuildPlaced
+RemoteEvent ReplicatedStorage.Remotes.BuildService.BuildRemoved
+RemoteFunction ReplicatedStorage.Remotes.NpcService.GetNpcCounterSnapshot
+RemoteEvent ReplicatedStorage.Remotes.NpcService.NpcCounterUpdated
+RemoteEvent ReplicatedStorage.Remotes.MazeTestService.RequestEnter
+RemoteEvent ReplicatedStorage.Remotes.MazeTestService.RequestExit
+RemoteEvent ReplicatedStorage.Remotes.MazeTestService.RequestSprint
+RemoteEvent ReplicatedStorage.Remotes.MazeTestService.UpdateSettings
+RemoteEvent ReplicatedStorage.Remotes.MazeTestService.MazePulse
+RemoteEvent ReplicatedStorage.Remotes.MazeTestService.CaptureSequence
+RemoteEvent ReplicatedStorage.Remotes.MazeLikeService.LikeReceived
+RemoteFunction ReplicatedStorage.Remotes.MazeLikeService.Request
+RemoteFunction ReplicatedStorage.Remotes.MonsterProgressionService.GetMonsterProgress
+RemoteFunction ReplicatedStorage.Remotes.MonsterProgressionService.PurchaseMonsterLevel
+RemoteFunction ReplicatedStorage.Remotes.MonsterService.PlaceMonsterSpawn
+RemoteFunction ReplicatedStorage.Remotes.MonsterService.GetMonsterSnapshot
+RemoteEvent ReplicatedStorage.Remotes.MonsterService.MonsterUpdated
+RemoteFunction ReplicatedStorage.Remotes.MonsterService.RequestMonsterControl
+RemoteEvent ReplicatedStorage.Remotes.MonsterService.MonsterControlInput
+RemoteFunction ReplicatedStorage.Remotes.ScientistOutpostService.RequestState
+RemoteFunction ReplicatedStorage.Remotes.DeviceService.Remove
+RemoteFunction ReplicatedStorage.Remotes.DeviceService.LeaveLocker
+RemoteFunction ReplicatedStorage.Remotes.DeviceService.GetInventory
+RemoteFunction ReplicatedStorage.Remotes.DeviceService.Place
+RemoteFunction ReplicatedStorage.Remotes.DeviceService.Preview
+RemoteEvent ReplicatedStorage.Remotes.DeviceService.Changed
+RemoteEvent ReplicatedStorage.Remotes.DeviceService.Travel
+RemoteEvent ReplicatedStorage.Remotes.DeviceService.AudioCue
+RemoteFunction ReplicatedStorage.Remotes.BaseClearService.ClearBase
+RemoteFunction ReplicatedStorage.Remotes.BaseSlotService.BaseSlots
+RemoteEvent ReplicatedStorage.Remotes.MazeEventService.StateChanged
+RemoteFunction ReplicatedStorage.Remotes.MazeEventService.RequestState
+RemoteFunction ReplicatedStorage.Remotes.TesterAdminService.Request
+RemoteFunction ReplicatedStorage.Remotes.BattlePassService.GetState
+RemoteFunction ReplicatedStorage.Remotes.BattlePassService.Action
+RemoteEvent ReplicatedStorage.Remotes.BattlePassService.Changed
+RemoteEvent ReplicatedStorage.Remotes.BattlePassService.MovementIntent
+RemoteEvent ReplicatedStorage.Remotes.BattlePassService.Flashlight
+RemoteFunction ReplicatedStorage.Remotes.BaseStreamingService.RequestBaseInterest
+RemoteFunction ReplicatedStorage.Remotes.PresentationPreferences.Request
+RemoteEvent ReplicatedStorage.SetLookAngles
+RemoteEvent ReplicatedStorage.Events.NpcCapturedEffect
+RemoteEvent ReplicatedStorage.NullexProjectileFX
+RemoteEvent ReplicatedStorage.NullexCageAudio
+RemoteEvent ReplicatedStorage.VisitorMotion.Lifecycle
+RemoteEvent ReplicatedStorage.MonsterMotion.Lifecycle
+
+[5] MODULES (ReplicatedStorage):
+Module: ReplicatedStorage.Shared.Services.BaseService.BaseTypes
+Module: ReplicatedStorage.Shared.Services.BaseService.BaseVisibilityConfig
+Module: ReplicatedStorage.Shared.Services.BaseService.BaseConfig
+Module: ReplicatedStorage.Shared.Services.BaseService.BaseStreamingConfig
+Module: ReplicatedStorage.Shared.Services.BaseService.BaseRegionSelector
+Module: ReplicatedStorage.Shared.Services.BaseService.FloorConfig
+Module: ReplicatedStorage.Shared.Services.BaseService.FloorPopulation
+Module: ReplicatedStorage.Shared.Services.BuildService.BuildConfig
+Module: ReplicatedStorage.Shared.Services.BuildService.BuildTypes
+Module: ReplicatedStorage.Shared.Services.BuildService.BuildDefinitions
+Module: ReplicatedStorage.Shared.Services.BuildService.GridMath
+Module: ReplicatedStorage.Shared.Services.BuildService.BaseVisualDetail
+Module: ReplicatedStorage.Shared.Services.BuildService.Level94Catalog
+Module: ReplicatedStorage.Shared.Services.MazeGraphService.DirectionUtils
+Module: ReplicatedStorage.Shared.Services.MazeGraphService.MazeGraphTypes
+Module: ReplicatedStorage.Shared.Services.MazeGraphService.GridDirectionResolver
+Module: ReplicatedStorage.Shared.Services.NpcService.NpcConfig
+Module: ReplicatedStorage.Shared.Services.NpcService.NpcTypes
+Module: ReplicatedStorage.Shared.Services.NpcService.VisitorAppearanceConfig
+Module: ReplicatedStorage.Shared.Services.NpcService.VisitorVisualConfig
+Module: ReplicatedStorage.Shared.Services.NpcService.NpcMotionConfig
+Module: ReplicatedStorage.Shared.Services.NpcService.NpcMotionCodec
+Module: ReplicatedStorage.Shared.Services.NpcService.NpcMotionBuffer
+Module: ReplicatedStorage.Shared.Services.SaveService.Data
+Module: ReplicatedStorage.Shared.Services.SaveService.SaveConfig
+Module: ReplicatedStorage.Shared.Services.SaveService.SaveTypes
+Module: ReplicatedStorage.Shared.Services.EconomyService.EconomyConfig
+Module: ReplicatedStorage.Shared.Services.EconomyService.EconomyTypes
+Module: ReplicatedStorage.Shared.Services.InventoryService.InventoryConfig
+Module: ReplicatedStorage.Shared.Services.InventoryService.InventoryTypes
+Module: ReplicatedStorage.Shared.Services.ShopService.ShopConfig
+Module: ReplicatedStorage.Shared.Services.ShopService.ShopTypes
+Module: ReplicatedStorage.Shared.Services.MonsterService.MonsterConfig
+Module: ReplicatedStorage.Shared.Services.MonsterService.MonsterTypes
+Module: ReplicatedStorage.Shared.Services.MonsterService.MonsterAttackReach
+Module: ReplicatedStorage.Shared.Services.MonsterService.MonsterPresentationConfig
+Module: ReplicatedStorage.Shared.Services.MonsterService.PremiumMonsterConfig
+Module: ReplicatedStorage.Shared.Services.MonsterService.PremiumStandVisibility
+Module: ReplicatedStorage.Shared.Services.MonsterService.MonsterControlMotion
+Module: ReplicatedStorage.Shared.Services.MonsterService.BattlePassMonsterConfig
+Module: ReplicatedStorage.Shared.Services.NotificationService.NotificationConfig
+Module: ReplicatedStorage.Shared.Services.NotificationService.NotificationTypes
+Module: ReplicatedStorage.Shared.Services.UpgradeService.UpgradeConfig
+Module: ReplicatedStorage.Shared.Services.UpgradeService.UpgradeTypes
+Module: ReplicatedStorage.Shared.Services.MazeTestService.MazeTestConfig
+Module: ReplicatedStorage.Shared.Services.MazeTestService.MazeTestTypes
+Module: ReplicatedStorage.Shared.Services.MazeTestService.MazeCaptureConfig
+Module: ReplicatedStorage.Shared.Services.MazeTestService.MazePulseAim
+Module: ReplicatedStorage.Shared.Services.SellService.SellConfig
+Module: ReplicatedStorage.Shared.Services.SellService.SellTypes
+Module: ReplicatedStorage.Shared.Services.TutorialService.TutorialConfig
+Module: ReplicatedStorage.Shared.Services.TutorialService.TutorialTypes
+Module: ReplicatedStorage.Shared.Services.MonetizationService.MonetizationConfig
+Module: ReplicatedStorage.Shared.Services.ScientistOutpostService.ScientistOutpostConfig
+Module: ReplicatedStorage.Shared.Services.ScientistOutpostService.ScientistOutpostTypes
+Module: ReplicatedStorage.Shared.Services.MonsterProgressionService.MonsterProgressionConfig
+Module: ReplicatedStorage.Shared.Services.MonsterProgressionService.MonsterProgressionTypes
+Module: ReplicatedStorage.Shared.Services.BaseClearService.BaseClearConfig
+Module: ReplicatedStorage.Shared.Services.BaseClearService.BaseClearTypes
+Module: ReplicatedStorage.Shared.Services.BaseSlotService.BaseSlotConfig
+Module: ReplicatedStorage.Shared.Services.BaseSlotService.BaseSlotTypes
+Module: ReplicatedStorage.Shared.Services.MazeLightingService.MazeLightingTypes
+Module: ReplicatedStorage.Shared.Services.MazeLightingService.MazeLightingConfig
+Module: ReplicatedStorage.Shared.Services.MazeLightingService.MazeRoomLightConfig
+Module: ReplicatedStorage.Shared.Services.MazeLightingService.MazeSurfaceConfig
+Module: ReplicatedStorage.Shared.Services.MazeSoundService.MazeSoundConfig
+Module: ReplicatedStorage.Shared.Services.AiService.AiConfig
+Module: ReplicatedStorage.Shared.Services.AiService.MoveSegment
+Module: ReplicatedStorage.Shared.Services.AiService.MovementTimeline
+Module: ReplicatedStorage.Shared.Services.DeviceService.DeviceConfig
+Module: ReplicatedStorage.Shared.Services.DeviceService.DeviceVisuals
+Module: ReplicatedStorage.Shared.Services.DeviceService.BearTrapVisual
+Module: ReplicatedStorage.Shared.Services.DeviceService.LockerVisual
+Module: ReplicatedStorage.Shared.Services.DeviceService.SecurityDoorVisual
+Module: ReplicatedStorage.Shared.Services.MazeLikeService.MazeLikeConfig
+Module: ReplicatedStorage.Shared.Services.TesterAdminService.TesterBalanceConfig
+Module: ReplicatedStorage.Shared.Services.TesterAdminService.BalanceFormula
+Module: ReplicatedStorage.Shared.Services.BattlePassService.BattlePassConfig
+Module: ReplicatedStorage.Shared.Services.BattlePassService.BattlePassRules
+Module: ReplicatedStorage.Shared.Services.BattlePassService.BattlePassTypes
+Module: ReplicatedStorage.Shared.Services.MazeEventService.MazeEventConfig
+Module: ReplicatedStorage.Shared.Services.MazeEventService.MazeEventTypes
+Module: ReplicatedStorage.Shared.Services.NullexService.NullexConfig
+Module: ReplicatedStorage.Shared.Services.NullexService.NullexTypes
+Module: ReplicatedStorage.Shared.Services.NullexService.NullexUiConfig
+Module: ReplicatedStorage.Shared.Services.NullexService.NullexPresentationConfig
+Module: ReplicatedStorage.Shared.Services.NullexService.PresentationPreferencesRules
+Module: ReplicatedStorage.Shared.Services.NullexService.NullexProjectileConfig
+Module: ReplicatedStorage.Shared.Services.NullexService.NullexSCPConfig
+Module: ReplicatedStorage.Shared.Modules.Zone
+Module: ReplicatedStorage.Shared.Modules.Zone.Enum
+Module: ReplicatedStorage.Shared.Modules.Zone.Enum.Accuracy
+Module: ReplicatedStorage.Shared.Modules.Zone.Enum.Detection
+Module: ReplicatedStorage.Shared.Modules.Zone.Janitor
+Module: ReplicatedStorage.Shared.Modules.Zone.OldSignal
+Module: ReplicatedStorage.Shared.Modules.Zone.Signal
+Module: ReplicatedStorage.Shared.Modules.Zone.VERSION
+Module: ReplicatedStorage.Shared.Modules.Zone.ZoneController
+Module: ReplicatedStorage.Shared.Modules.Zone.ZoneController.CollectiveWorldModel
+Module: ReplicatedStorage.Shared.Modules.Zone.ZoneController.Tracker
+Module: ReplicatedStorage.Shared.Modules.Zone.ZonePlusReference
+Module: ReplicatedStorage.Shared.Modules.PerfProbe
+Module: ReplicatedStorage.Shared.Modules.UI.ScaleComposer
+Module: ReplicatedStorage.Shared.Modules.UI.FormatNumber
+Module: ReplicatedStorage.Shared.Modules.UI.ButtonFX
+Module: ReplicatedStorage.Shared.Modules.UI.Message
+Module: ReplicatedStorage.Shared.Modules.UI.TutorialUtils
+Module: ReplicatedStorage.Shared.Modules.UI.Confetti
+Module: ReplicatedStorage.Shared.Modules.UI.ShopRarityColors
+Module: ReplicatedStorage.Shared.Modules.UI.MarketplacePrice
+Module: ReplicatedStorage.Shared.Modules.UI.ReticleDot
+Module: ReplicatedStorage.Packages.DataServiceTyped
+Module: ReplicatedStorage.Packages.jecs
+Module: ReplicatedStorage.Packages._Index.leifstout_dataservicetyped@1.0.4.dataservicetyped
+Module: ReplicatedStorage.Packages._Index.leifstout_dataservicetyped@1.0.4.dataservicetyped.DataServiceClient
+Module: ReplicatedStorage.Packages._Index.leifstout_dataservicetyped@1.0.4.dataservicetyped.DataServiceServer
+Module: ReplicatedStorage.Packages._Index.leifstout_dataservicetyped@1.0.4.dataservicetyped.DataServiceUtils
+Module: ReplicatedStorage.Packages._Index.leifstout_dataservicetyped@1.0.4.dataservicetyped.Value
+Module: ReplicatedStorage.Packages._Index.leifstout_dataservicetyped@1.0.4.dataservicetyped.ReplicationPolicy
+Module: ReplicatedStorage.Packages._Index.leifstout_dataservicetyped@1.0.4.Networker
+Module: ReplicatedStorage.Packages._Index.leifstout_dataservicetyped@1.0.4.ProfileStore
+Module: ReplicatedStorage.Packages._Index.leifstout_dataservicetyped@1.0.4.Signal
+Module: ReplicatedStorage.Packages._Index.leifstout_networker@0.3.1.networker
+Module: ReplicatedStorage.Packages._Index.leifstout_networker@0.3.1.networker.NetworkerClient
+Module: ReplicatedStorage.Packages._Index.leifstout_networker@0.3.1.networker.NetworkerServer
+Module: ReplicatedStorage.Packages._Index.leifstout_networker@0.3.1.networker.NetworkerUtils
+Module: ReplicatedStorage.Packages._Index.leifstout_networker@0.3.1.Signal
+Module: ReplicatedStorage.Packages._Index.lm-loleris_profilestore@1.0.3.profilestore
+Module: ReplicatedStorage.Packages._Index.sleitnick_signal@2.0.3.signal
+Module: ReplicatedStorage.Packages._Index.sleitnick_signal@2.0.3.signal.init.test
+Module: ReplicatedStorage.Packages._Index.sleitnick_signal@2.0.3.signal.wally
+Module: ReplicatedStorage.Packages._Index.ukendio_jecs@0.11.0.jecs
+Module: ReplicatedStorage.Gui.Default.StowayGui.HookFuncs.DefaultHooks
+Module: ReplicatedStorage.Gui.Admin.StowayAdmin.HookFuncs.AdminHooks
+Module: ReplicatedStorage.Gui.Grass.StowayGrass.HookFuncs.GrassHooks
+Module: ReplicatedStorage.Gui.Metal.StowayMetal.HookFuncs.MetalHooks
